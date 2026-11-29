@@ -2,7 +2,7 @@
 
 <!-- Generated from wishlist.yaml via "npm run render". Do not edit manually. -->
 
-**Jump to:** [Kayak (15)](#kayak) · [Fishing tackle (39)](#fishing-tackle) · [Grilling (3)](#grilling) · [Guitar (5)](#guitar) · [Decorations (2)](#decorations)
+**Jump to:** [Kayak (15)](#kayak) · [Fishing tackle (38)](#fishing-tackle) · [Grilling (3)](#grilling) · [Guitar (5)](#guitar) · [Decorations (2)](#decorations)
 
 ---
 
@@ -212,16 +212,7 @@
 
 ### $5+
 
-#### 1. [Rapala Ultra Light Minnow](https://www.rapala.com/us_en/ultra-light-minnow?childSku=us-ULM04YP)
-
-<img src="https://www.rapala.eu/img/940/940/resize/catalog/product/8/0/80ebcd13205371_aek37cgis1183a528ah21f8m3n_91b3a5b7.png" alt="Ultra Light Minnow" width="180" />
-
-**$8.49** · [Buy at FishUSA.com](https://www.fishusa.com/Rapala-Ultra-Light-Minnow-Lures/) · _Checked 2026-11-27_
-
-- **Colors:** Pink clown, yellow perch, and shad
-- **Size:** 1-1/2''
-
-#### 2. [Rapala Ultra Light Shad](https://www.rapala.com/us_en/ultra-light-shad?childSku=us-ULS04CLN)
+#### 1. [Rapala Ultra Light Shad](https://www.rapala.com/us_en/ultra-light-shad?childSku=us-ULS04CLN)
 
 <img src="https://www.rapala.eu/img/940/940/resize/catalog/product/9/6/96af7e4a3efa11_ob6o9fscit01nai09e5d2f9v7k_bc511499.png" alt="Ultra Light Shad" width="180" />
 
@@ -230,7 +221,7 @@
 - **Color:** Brown trout
 - **Size:** 1-1/2''
 
-#### 3. [Rapala Ultra Light Crank](https://www.rapala.com/us_en/ultra-light-crank?childSku=us-ULC03PCL)
+#### 2. [Rapala Ultra Light Crank](https://www.rapala.com/us_en/ultra-light-crank?childSku=us-ULC03PCL)
 
 <img src="https://www.rapala.eu/img/940/940/resize/catalog/product/4/2/4233508eeb5f0e_uu6e89lo2h53b8u3fjstv6js55_de5c2e1b.png" alt="Ultra Light Crank" width="180" />
 
@@ -239,7 +230,7 @@
 - **Colors:** Pink clown, ~~yellow perch~~, ~~shad~~, and gold
 - **Size:** 1-1/2''
 
-#### 4. [Northland Rigged Tungsten Pin Fry](https://shop.northlandtackle.com/panfish-tungsten/rigged-tungsten-pin-fry/)
+#### 3. [Northland Rigged Tungsten Pin Fry](https://shop.northlandtackle.com/panfish-tungsten/rigged-tungsten-pin-fry/)
 
 <img src="https://cdn11.bigcommerce.com/s-ep43zhbw9d/images/stencil/220x220/products/1243/7888/RTPF-13__33745.1726165145.jpg?c=2" alt="Pin Fry" width="180" />
 
@@ -248,7 +239,7 @@
 - **Colors:** Fruit fly, glo white, gold, and woodtick
 - **Weight:** 1/28 oz.
 
-#### 5. [Tungsten Jig Heads](https://widowmakerlures.com/products/tungsten-jig-heads-pack.html)
+#### 4. [Tungsten Jig Heads](https://widowmakerlures.com/products/tungsten-jig-heads-pack.html)
 
 <img src="https://cdn11.bigcommerce.com/s-pcnmu107/images/stencil/160w/products/198/954/All_3_colors_copy__02689.1698245574.jpg?c=2" alt="Jig head" width="180" />
 
@@ -257,7 +248,7 @@
 - **Colors:** Gold/black, firetiger, and pink/white
 - **Size:** 1/32 oz.
 
-#### 6. [Warbird Hand Tied Jigs](https://jenkofishing.com/products/warbird-hand-tied-jigs)
+#### 5. [Warbird Hand Tied Jigs](https://jenkofishing.com/products/warbird-hand-tied-jigs)
 
 <img src="https://jenkofishing.com/cdn/shop/products/WarbirdColors.jpg?v=1627656398" alt="Warbird Jig" width="180" />
 
@@ -266,7 +257,7 @@
 - **Colors:** Blue white pink, pink pink white, and white white chart
 - **Size:** 1/32 oz.
 
-#### 7. [Burro Bug](https://www.mulefishing.com/collections/mule-fishing/products/burro-bug)
+#### 6. [Burro Bug](https://www.mulefishing.com/collections/mule-fishing/products/burro-bug)
 
 <img src="https://www.mulefishing.com/cdn/shop/products/5612_540x.jpg?v=1678185043" alt="Burro Bug" width="180" />
 
@@ -274,7 +265,7 @@
 
 - **Colors:** GP black flake, pasture fire, and rodeo clown
 
-#### 8. [Berkley Gulp! Fat Floating Trout Worms](https://www.berkley-fishing.com/products/gulp-fat-floating-trout-worm?variant=42291118473355)
+#### 7. [Berkley Gulp! Fat Floating Trout Worms](https://www.berkley-fishing.com/products/gulp-fat-floating-trout-worm?variant=42291118473355)
 
 <img src="https://www.berkley-fishing.com/cdn/shop/files/1265859.jpg?v=1713987567&amp;width=600" alt="Trout Worms" width="180" />
 
@@ -282,7 +273,7 @@
 
 - **Colors:** Bubblegum, chartreuse, and nightcrawler
 
-#### 9. [Bobby Garland Dock Shoot'R Pull Tabs](https://rogerssportinggoods.com/bobby-garland-dock-shootr-pull-tabs-24-pack/)
+#### 8. [Bobby Garland Dock Shoot'R Pull Tabs](https://rogerssportinggoods.com/bobby-garland-dock-shootr-pull-tabs-24-pack/)
 
 <img src="https://cdn11.bigcommerce.com/s-s2ydjd5yv9/images/stencil/400w/attribute_rule_images/48993_source_1667181124.jpg" alt="Pull Tabs" width="180" />
 
@@ -290,7 +281,7 @@
 
 - **Colors:** Holographic scale and natural fin
 
-#### 10. [Original Road Runner Heads](https://ttiblakemore.com/product/road-runner/road-runner-heads/original-road-runner-heads-road-runner-heads/original-road-runner-heads-4pk/)
+#### 9. [Original Road Runner Heads](https://ttiblakemore.com/product/road-runner/road-runner-heads/original-road-runner-heads-road-runner-heads/original-road-runner-heads-4pk/)
 
 <img src="https://ttiblakemore.com/wp-content/uploads/2019/07/033-Web-Scaled.jpg" alt="Road Runner Head" width="180" />
 
@@ -326,6 +317,7 @@
 **$4.99** · [Buy at ZManFishing.com](https://zmanfishing.com/products/flashback-r-mini) · _Checked 2026-11-27_
 
 - **Colors:** Chartreuse rainbow, gold black, and silver natural
+- **Size:** 1/16 oz.
 
 #### 4. [Mule Jig (1/32oz)](https://www.mulefishing.com/collections/mule-fishing/products/mule-jig-1-32oz)
 
