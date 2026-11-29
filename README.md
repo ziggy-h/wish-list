@@ -144,11 +144,17 @@
 - **Power:** Light
 - **Action:** Fast
 
-#### 3. [Dexter Outdoors® SG133-7EG 7 inch SOFGRIP® flexible fillet knife with Edge Guard](https://dexteroutdoors.com/sg133-7eg-7-inch-sofgrip-flexible-fillet-knife-with-edge-guard/)
+---
 
-<img src="https://cdn11.bigcommerce.com/s-p47pziauz6/images/stencil/960w/products/324/1099/SG133-7EG_ASIN_B0853FDFPV_copy__56671.1752257046.jpg?c=1" alt="Flexible Fillet Knife" width="180" />
+### $25+
 
-**$54.99** · [Buy at DexterOutdoors.com](https://dexteroutdoors.com/sg133-7eg-7-inch-sofgrip-flexible-fillet-knife-with-edge-guard/) · _Checked 2026-11-23_
+#### 1. [S133N-7EG 7 inch Sani-Safe™ Narrow, flexible fillet knife with Edge Guard](https://dexteroutdoors.com/dexter-outdoors-s133n-7eg-7-inch-sani-safe-narrow-flexible-fillet-knife-with-edge-guard/)
+
+<img src="https://cdn11.bigcommerce.com/s-p47pziauz6/products/290/images/975/S133N-7EG_28313__50389.1755712909.386.513.png?c=1" alt="Sani-Safe Narrow Flexible Fillet Knife" width="180" />
+
+**$46.99** · [Buy at DexterOutdoors.com](https://dexteroutdoors.com/dexter-outdoors-s133n-7eg-7-inch-sani-safe-narrow-flexible-fillet-knife-with-edge-guard/) · _Checked 2026-11-28_
+
+- **Notes:** Use discount code `reed20` for 20% off (~$37.59).
 
 ---
 
