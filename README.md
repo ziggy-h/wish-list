@@ -191,9 +191,9 @@
 
 **$15.27** · [Buy at DicksSportingGoods.com](https://www.dickssportinggoods.com/p/flambeau-terminal-ultimate-slim-waterproof-tuff-tainer-22fmbutrmnlltmttftbx/22fmbutrmnlltmttftbx?sku=24229557&camp=CSE:DSG_2301622352571_PLA_pla-4583383006479164&gclid=6a750d5125ad173be72664643dac8da9&gclsrc=3p.ds&msclkid=6a750d5125ad173be72664643dac8da9) · _Checked 2025-12-07_
 
-#### 5. [X-Rap XR04](https://www.rapala.com/us_en/x-rap?childSku=us-XR04BTR)
+#### 5. [X-Rap XR04](https://www.rapala.com/us_en/x-rap?childSku=us-XR04YP)
 
-<img src="https://www.rapala.eu/img/940/940/resize/catalog/product/c/f/cf01e8ce7c6cef_qfdi7l5hlp141aj5bfdhlfv13h_95aa090b.png" alt="XR04" width="180" />
+<img src="https://cdn11.bigcommerce.com/s-s2ydjd5yv9/images/stencil/500x500/products/1436/49110/Perch__80496.1781111192.jpg?compression=lossy" alt="X-Rap XR04 Yellow Perch" width="180" />
 
 **$12.99** · [Buy at FishUSA.com](https://www.fishusa.com/Rapala-XRap-Lures/) · _Checked 2026-11-27_
 
@@ -223,7 +223,7 @@
 
 #### 2. [Rapala Ultra Light Crank](https://www.rapala.com/us_en/ultra-light-crank?childSku=us-ULC03PCL)
 
-<img src="https://www.rapala.eu/img/940/940/resize/catalog/product/4/2/4233508eeb5f0e_uu6e89lo2h53b8u3fjstv6js55_de5c2e1b.png" alt="Ultra Light Crank" width="180" />
+<img src="https://cdn.shopify.com/s/files/1/0980/2973/2209/files/f11917-gold01.jpg?v=1774538180&amp;width=500" alt="Ultra Light Crank" width="180" />
 
 **$7.99** · [Buy at ShopTackleShack.com](https://shoptackleshack.com/products/rapala-ultra-light-crank) · _Checked 2026-11-27_
 

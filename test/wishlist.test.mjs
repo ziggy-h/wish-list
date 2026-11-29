@@ -13,6 +13,7 @@ import {
   checkImages,
   computeStats,
   daysBetweenIsoDates,
+  detectImageMime,
   escapeHtmlAttr,
   formatColors,
   formatImageCheckReport,
@@ -321,36 +322,49 @@ describe('computeStats and formatStats', () => {
   });
 });
 
+const JPEG_BYTES = new Uint8Array([0xff, 0xd8, 0xff, 0xe0, 0x00, 0x10, 0x4a, 0x46]);
+const PNG_BYTES = new Uint8Array([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]);
+
 describe('checkImageUrl and checkImages', () => {
-  it('accepts live 200 image/* responses on HEAD and falls back to GET on 405', async () => {
+  it('detects common image formats from leading magic bytes', () => {
+    assert.equal(detectImageMime(JPEG_BYTES), 'image/jpeg');
+    assert.equal(detectImageMime(PNG_BYTES), 'image/png');
+    assert.equal(detectImageMime(new TextEncoder().encode('GIF89a...')), 'image/gif');
+    assert.equal(detectImageMime(new TextEncoder().encode('RIFFxxxxWEBP')), 'image/webp');
+    assert.equal(detectImageMime(new TextEncoder().encode('<html>404</html>')), null);
+  });
+
+  it('accepts live 200/206 image/* responses with valid magic bytes and retries without Range on 416', async () => {
     const calls = [];
     const mockFetch = async (url, init) => {
-      calls.push({ url, method: init.method });
-      if (url.includes('head-ok')) {
-        return new Response(null, { status: 200, headers: { 'content-type': 'image/jpeg' } });
+      calls.push({ url, method: init.method, range: init.headers?.range ?? null });
+      if (url.includes('range-ok')) {
+        return new Response(JPEG_BYTES, { status: 206, headers: { 'content-type': 'image/jpeg' } });
       }
-      if (url.includes('head-405') && init.method === 'HEAD') {
-        return new Response(null, { status: 405 });
+      if (url.includes('no-range') && init.headers?.range) {
+        return new Response(null, { status: 416 });
       }
-      return new Response('img', { status: 200, headers: { 'content-type': 'image/png; charset=utf-8' } });
+      return new Response(PNG_BYTES, {
+        status: 200,
+        headers: { 'content-type': 'image/png; charset=utf-8' },
+      });
     };
 
-    const okHead = await checkImageUrl('https://example.com/head-ok.jpg', { fetchImpl: mockFetch });
-    assert.equal(okHead.ok, true);
-    assert.equal(okHead.method, 'HEAD');
-    assert.equal(okHead.contentType, 'image/jpeg');
+    const okRange = await checkImageUrl('https://example.com/range-ok.jpg', { fetchImpl: mockFetch });
+    assert.equal(okRange.ok, true);
+    assert.equal(okRange.method, 'GET');
+    assert.equal(okRange.contentType, 'image/jpeg');
 
-    const okFallback = await checkImageUrl('https://example.com/head-405.png', { fetchImpl: mockFetch });
+    const okFallback = await checkImageUrl('https://example.com/no-range.png', { fetchImpl: mockFetch });
     assert.equal(okFallback.ok, true);
-    assert.equal(okFallback.method, 'GET');
     assert.equal(okFallback.contentType, 'image/png');
     assert.deepEqual(
-      calls.filter((c) => c.url.includes('head-405')).map((c) => c.method),
-      ['HEAD', 'GET'],
+      calls.filter((c) => c.url.includes('no-range')).map((c) => c.range),
+      ['bytes=0-63', null],
     );
   });
 
-  it('flags 404s, soft-404 text/html responses, and network errors as dead', async () => {
+  it('flags 404s, soft-404 HTML, MIME/magic-byte mismatches, and network errors as dead', async () => {
     const mockFetch = async (url) => {
       if (url.includes('missing')) {
         return new Response(null, { status: 404 });
@@ -359,6 +373,13 @@ describe('checkImageUrl and checkImages', () => {
         return new Response('<html>not found</html>', {
           status: 200,
           headers: { 'content-type': 'text/html' },
+        });
+      }
+      if (url.includes('fake-png')) {
+        // Simulates a JPEG placeholder served with a mismatched image/png Content-Type header
+        return new Response(JPEG_BYTES, {
+          status: 200,
+          headers: { 'content-type': 'image/png' },
         });
       }
       throw new Error('ENOTFOUND');
@@ -372,6 +393,10 @@ describe('checkImageUrl and checkImages', () => {
     assert.equal(rHtml.ok, false);
     assert.match(rHtml.reason, /Non-image content-type: text\/html/);
 
+    const rMismatch = await checkImageUrl('https://example.com/fake-png.png', { fetchImpl: mockFetch });
+    assert.equal(rMismatch.ok, false);
+    assert.match(rMismatch.reason, /Content-Type mismatch/);
+
     const rErr = await checkImageUrl('https://example.com/offline.jpg', { fetchImpl: mockFetch });
     assert.equal(rErr.ok, false);
     assert.match(rErr.reason, /ENOTFOUND/);
@@ -383,7 +408,7 @@ describe('checkImageUrl and checkImages', () => {
       if (url.includes('cheap.jpg')) {
         return new Response(null, { status: 404 });
       }
-      return new Response(null, { status: 200, headers: { 'content-type': 'image/jpeg' } });
+      return new Response(JPEG_BYTES, { status: 200, headers: { 'content-type': 'image/jpeg' } });
     };
 
     const report = await checkImages(data, { fetchImpl: mockFetch });

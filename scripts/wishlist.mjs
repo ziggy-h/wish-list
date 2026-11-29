@@ -540,9 +540,102 @@ const IMAGE_USER_AGENT =
   'Mozilla/5.0 (compatible; ziggy-h-wishlist-image-checker/1.0; +https://github.com/ziggy-h/wish-list)';
 
 /**
- * Test whether a single image URL is reachable and serves an image response.
- * Tries HEAD first and falls back to GET when servers reject HEAD (403/405/501)
- * or omit Content-Type on HEAD.
+ * Detect an image MIME type from the leading bytes of a response body.
+ * @param {Uint8Array} bytes
+ * @returns {string | null}
+ */
+export function detectImageMime(bytes) {
+  if (!bytes || bytes.length < 3) return null;
+
+  // JPEG: FF D8 FF
+  if (bytes[0] === 0xff && bytes[1] === 0xd8 && bytes[2] === 0xff) {
+    return 'image/jpeg';
+  }
+  // PNG: 89 50 4E 47 0D 0A 1A 0A
+  if (
+    bytes.length >= 8 &&
+    bytes[0] === 0x89 &&
+    bytes[1] === 0x50 &&
+    bytes[2] === 0x4e &&
+    bytes[3] === 0x47 &&
+    bytes[4] === 0x0d &&
+    bytes[5] === 0x0a &&
+    bytes[6] === 0x1a &&
+    bytes[7] === 0x0a
+  ) {
+    return 'image/png';
+  }
+  // GIF: GIF87a / GIF89a
+  if (bytes.length >= 6) {
+    const sig6 = String.fromCharCode(...bytes.subarray(0, 6));
+    if (sig6 === 'GIF87a' || sig6 === 'GIF89a') {
+      return 'image/gif';
+    }
+  }
+  // WebP: RIFF....WEBP
+  if (bytes.length >= 12) {
+    const riff = String.fromCharCode(...bytes.subarray(0, 4));
+    const webp = String.fromCharCode(...bytes.subarray(8, 12));
+    if (riff === 'RIFF' && webp === 'WEBP') {
+      return 'image/webp';
+    }
+    // AVIF / HEIF ISO BMFF container: ....ftyp
+    const ftyp = String.fromCharCode(...bytes.subarray(4, 8));
+    if (ftyp === 'ftyp') {
+      return 'image/avif';
+    }
+  }
+  // SVG text
+  const textPrefix = new TextDecoder('utf-8', { fatal: false })
+    .decode(bytes.subarray(0, 64))
+    .trimStart()
+    .toLowerCase();
+  if (textPrefix.startsWith('<svg') || (textPrefix.startsWith('<?xml') && textPrefix.includes('<svg'))) {
+    return 'image/svg+xml';
+  }
+
+  return null;
+}
+
+function normalizeImageMime(mime) {
+  if (!mime) return null;
+  if (mime === 'image/jpg' || mime === 'image/pjpeg') return 'image/jpeg';
+  if (mime === 'image/heif' || mime === 'image/heic') return 'image/avif';
+  return mime;
+}
+
+async function readLeadingBytes(res, maxBytes = 64) {
+  if (!res.body || typeof res.body.getReader !== 'function') {
+    return null;
+  }
+  const reader = res.body.getReader();
+  const chunks = [];
+  let total = 0;
+  try {
+    while (total < maxBytes) {
+      const { value, done } = await reader.read();
+      if (done || !value) break;
+      chunks.push(value);
+      total += value.length;
+    }
+  } finally {
+    await reader.cancel().catch(() => {});
+  }
+  const out = new Uint8Array(Math.min(total, maxBytes));
+  let offset = 0;
+  for (const chunk of chunks) {
+    const slice = chunk.subarray(0, out.length - offset);
+    out.set(slice, offset);
+    offset += slice.length;
+    if (offset >= out.length) break;
+  }
+  return out;
+}
+
+/**
+ * Test whether a single image URL is reachable and serves a valid image response.
+ * Fetches leading bytes to verify image magic bytes and Content-Type consistency
+ * (catching soft-404 HTML pages and placeholder fallbacks with mismatched MIME headers).
  * @param {string} url
  * @param {{ timeoutMs?: number, fetchImpl?: typeof fetch }} [options]
  */
@@ -550,40 +643,39 @@ export async function checkImageUrl(
   url,
   { timeoutMs = DEFAULT_IMAGE_TIMEOUT_MS, fetchImpl = fetch } = {},
 ) {
-  const attempt = async (method) => {
-    const res = await fetchImpl(url, {
+  const attempt = async (method, withRange = false) => {
+    const headers = {
+      'user-agent': IMAGE_USER_AGENT,
+      accept: 'image/avif,image/webp,image/apng,image/*,*/*;q=0.8',
+    };
+    if (withRange) {
+      headers.range = 'bytes=0-63';
+    }
+    return fetchImpl(url, {
       method,
       redirect: 'follow',
-      headers: {
-        'user-agent': IMAGE_USER_AGENT,
-        accept: 'image/avif,image/webp,image/apng,image/*,*/*;q=0.8',
-      },
+      headers,
       signal: AbortSignal.timeout(timeoutMs),
     });
-    if (res.body && typeof res.body.cancel === 'function') {
-      await res.body.cancel().catch(() => {});
-    }
-    return res;
   };
 
   try {
-    let res = await attempt('HEAD');
-    let methodUsed = 'HEAD';
-    const headContentType = (res.headers?.get('content-type') || '').toLowerCase();
+    let res = await attempt('GET', true);
+    let methodUsed = 'GET';
 
-    if (
-      res.status === 403 ||
-      res.status === 405 ||
-      res.status === 501 ||
-      (res.ok && !headContentType)
-    ) {
-      res = await attempt('GET');
-      methodUsed = 'GET';
+    if (!res.ok && (res.status === 400 || res.status === 416)) {
+      if (res.body && typeof res.body.cancel === 'function') {
+        await res.body.cancel().catch(() => {});
+      }
+      res = await attempt('GET', false);
     }
 
     const contentType = (res.headers?.get('content-type') || '').split(';')[0].trim().toLowerCase();
 
     if (!res.ok) {
+      if (res.body && typeof res.body.cancel === 'function') {
+        await res.body.cancel().catch(() => {});
+      }
       return {
         ok: false,
         status: res.status,
@@ -594,6 +686,9 @@ export async function checkImageUrl(
     }
 
     if (contentType && !contentType.startsWith('image/')) {
+      if (res.body && typeof res.body.cancel === 'function') {
+        await res.body.cancel().catch(() => {});
+      }
       return {
         ok: false,
         status: res.status,
@@ -601,6 +696,39 @@ export async function checkImageUrl(
         method: methodUsed,
         reason: `Non-image content-type: ${contentType}`,
       };
+    }
+
+    const leadingBytes = await readLeadingBytes(res, 64);
+    if (leadingBytes !== null) {
+      if (leadingBytes.length === 0) {
+        return {
+          ok: false,
+          status: res.status,
+          contentType: contentType || null,
+          method: methodUsed,
+          reason: 'Empty image response body',
+        };
+      }
+      const detectedMime = detectImageMime(leadingBytes);
+      if (!detectedMime) {
+        return {
+          ok: false,
+          status: res.status,
+          contentType: contentType || null,
+          method: methodUsed,
+          reason: 'Unrecognized or non-image payload bytes',
+        };
+      }
+      const normalizedHeader = normalizeImageMime(contentType);
+      if (normalizedHeader && normalizedHeader !== detectedMime) {
+        return {
+          ok: false,
+          status: res.status,
+          contentType,
+          method: methodUsed,
+          reason: `Content-Type mismatch: header ${contentType} does not match detected ${detectedMime}`,
+        };
+      }
     }
 
     return {
