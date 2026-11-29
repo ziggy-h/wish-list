@@ -332,22 +332,6 @@ categories:
             purchased: true
           - gold
         size: 1-1/2''
-      - id: rapala-ultra-light-minnow
-        name: Rapala Ultra Light Minnow
-        url: https://www.rapala.com/us_en/ultra-light-minnow?childSku=us-ULM04YP
-        image:
-          alt: Ultra Light Minnow
-          url: https://www.rapala.eu/img/940/940/resize/catalog/product/8/0/80ebcd13205371_aek37cgis1183a528ah21f8m3n_91b3a5b7.png
-        price: 8.49
-        retrieved: 2026-11-27
-        retailer:
-          name: FishUSA.com
-          url: https://www.fishusa.com/Rapala-Ultra-Light-Minnow-Lures/
-        colors:
-          - Pink clown
-          - yellow perch
-          - shad
-        size: 1-1/2''
       - id: rapala-ultra-light-shad
         name: Rapala Ultra Light Shad
         url: https://www.rapala.com/us_en/ultra-light-shad?childSku=us-ULS04CLN
@@ -566,6 +550,7 @@ categories:
           - Chartreuse rainbow
           - gold black
           - silver natural
+        size: 1/16 oz.
       - id: bobby-garland-dock-shootr-pull-tabs
         name: Bobby Garland Dock Shoot'R Pull Tabs
         url: https://rogerssportinggoods.com/bobby-garland-dock-shootr-pull-tabs-24-pack/
