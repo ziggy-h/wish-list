@@ -2,7 +2,7 @@
 
 <!-- Generated from wishlist.yaml via "npm run render". Do not edit manually. -->
 
-**Jump to:** [Kayak (15)](#kayak) · [Fishing tackle (41)](#fishing-tackle) · [Grilling (3)](#grilling) · [Guitar (5)](#guitar) · [Decorations (2)](#decorations)
+**Jump to:** [Kayak (15)](#kayak) · [Fishing tackle (39)](#fishing-tackle) · [Grilling (3)](#grilling) · [Guitar (5)](#guitar) · [Decorations (2)](#decorations)
 
 ---
 
@@ -239,23 +239,7 @@
 - **Colors:** Pink clown, ~~yellow perch~~, ~~shad~~, and gold
 - **Size:** 1-1/2''
 
-#### 4. [Stoneflies](https://nikko-fishing.myshopify.com/collections/stoneflies)
-
-<img src="https://nikko-fishing.myshopify.com/cdn/shop/files/4580269449551.MAIN_1024x1024@2x.png?v=1739916853" alt="Stoneflies" width="180" />
-
-**$7.99** · [Buy at FishUSA.com](https://www.fishusa.com/Nikko-Dappy-Stonefly/) · _Checked 2026-11-27_
-
-- **Color:** Mudbug (#955)
-
-#### 5. [Caddisfly 1.5](https://nikko-fishing.myshopify.com/products/caddisfly-1-5-mudbug-943)
-
-<img src="https://nikko-fishing.myshopify.com/cdn/shop/products/7222200_540x.jpg?v=1669771478" alt="Caddisfly" width="180" />
-
-**$7.99** · [Buy at FishUSA.com](https://www.fishusa.com/Nikko-Caddisfly_3/) · _Checked 2026-11-27_
-
-- **Color:** Mudbug (#943)
-
-#### 6. [Northland Rigged Tungsten Pin Fry](https://shop.northlandtackle.com/panfish-tungsten/rigged-tungsten-pin-fry/)
+#### 4. [Northland Rigged Tungsten Pin Fry](https://shop.northlandtackle.com/panfish-tungsten/rigged-tungsten-pin-fry/)
 
 <img src="https://cdn11.bigcommerce.com/s-ep43zhbw9d/images/stencil/220x220/products/1243/7888/RTPF-13__33745.1726165145.jpg?c=2" alt="Pin Fry" width="180" />
 
@@ -264,7 +248,7 @@
 - **Colors:** Fruit fly, glo white, gold, and woodtick
 - **Weight:** 1/28 oz.
 
-#### 7. [Tungsten Jig Heads](https://widowmakerlures.com/products/tungsten-jig-heads-pack.html)
+#### 5. [Tungsten Jig Heads](https://widowmakerlures.com/products/tungsten-jig-heads-pack.html)
 
 <img src="https://cdn11.bigcommerce.com/s-pcnmu107/images/stencil/160w/products/198/954/All_3_colors_copy__02689.1698245574.jpg?c=2" alt="Jig head" width="180" />
 
@@ -273,7 +257,7 @@
 - **Colors:** Gold/black, firetiger, and pink/white
 - **Size:** 1/32 oz.
 
-#### 8. [Warbird Hand Tied Jigs](https://jenkofishing.com/products/warbird-hand-tied-jigs)
+#### 6. [Warbird Hand Tied Jigs](https://jenkofishing.com/products/warbird-hand-tied-jigs)
 
 <img src="https://jenkofishing.com/cdn/shop/products/WarbirdColors.jpg?v=1627656398" alt="Warbird Jig" width="180" />
 
@@ -282,7 +266,7 @@
 - **Colors:** Blue white pink, pink pink white, and white white chart
 - **Size:** 1/32 oz.
 
-#### 9. [Burro Bug](https://www.mulefishing.com/collections/mule-fishing/products/burro-bug)
+#### 7. [Burro Bug](https://www.mulefishing.com/collections/mule-fishing/products/burro-bug)
 
 <img src="https://www.mulefishing.com/cdn/shop/products/5612_540x.jpg?v=1678185043" alt="Burro Bug" width="180" />
 
@@ -290,7 +274,7 @@
 
 - **Colors:** GP black flake, pasture fire, and rodeo clown
 
-#### 10. [Berkley Gulp! Fat Floating Trout Worms](https://www.berkley-fishing.com/products/gulp-fat-floating-trout-worm?variant=42291118473355)
+#### 8. [Berkley Gulp! Fat Floating Trout Worms](https://www.berkley-fishing.com/products/gulp-fat-floating-trout-worm?variant=42291118473355)
 
 <img src="https://www.berkley-fishing.com/cdn/shop/files/1265859.jpg?v=1713987567&amp;width=600" alt="Trout Worms" width="180" />
 
@@ -298,7 +282,7 @@
 
 - **Colors:** Bubblegum, chartreuse, and nightcrawler
 
-#### 11. [Bobby Garland Dock Shoot'R Pull Tabs](https://rogerssportinggoods.com/bobby-garland-dock-shootr-pull-tabs-24-pack/)
+#### 9. [Bobby Garland Dock Shoot'R Pull Tabs](https://rogerssportinggoods.com/bobby-garland-dock-shootr-pull-tabs-24-pack/)
 
 <img src="https://cdn11.bigcommerce.com/s-s2ydjd5yv9/images/stencil/400w/attribute_rule_images/48993_source_1667181124.jpg" alt="Pull Tabs" width="180" />
 
@@ -306,7 +290,7 @@
 
 - **Colors:** Holographic scale and natural fin
 
-#### 12. [Original Road Runner Heads](https://ttiblakemore.com/product/road-runner/road-runner-heads/original-road-runner-heads-road-runner-heads/original-road-runner-heads-4pk/)
+#### 10. [Original Road Runner Heads](https://ttiblakemore.com/product/road-runner/road-runner-heads/original-road-runner-heads-road-runner-heads/original-road-runner-heads-4pk/)
 
 <img src="https://ttiblakemore.com/wp-content/uploads/2019/07/033-Web-Scaled.jpg" alt="Road Runner Head" width="180" />
 
