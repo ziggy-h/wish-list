@@ -391,6 +391,8 @@ categories:
           url: https://www.fishusa.com/Nikko-Dappy-Stonefly/
         colors:
           - Mudbug (#955)
+        purchased: true
+        purchased_date: "2026-11-29"
       - id: nikko-caddisfly-1-5
         name: Caddisfly 1.5
         url: https://nikko-fishing.myshopify.com/products/caddisfly-1-5-mudbug-943
@@ -404,6 +406,8 @@ categories:
           url: https://www.fishusa.com/Nikko-Caddisfly_3/
         colors:
           - Mudbug (#943)
+        purchased: true
+        purchased_date: "2026-11-29"
       - id: northland-rigged-tungsten-pin-fry
         name: Northland Rigged Tungsten Pin Fry
         url: https://shop.northlandtackle.com/panfish-tungsten/rigged-tungsten-pin-fry/
