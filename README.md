@@ -2,7 +2,7 @@
 
 <!-- Generated from wishlist.yaml via "npm run render". Do not edit manually. -->
 
-**Jump to:** [Kayak (15)](#kayak) · [Fishing tackle (40)](#fishing-tackle) · [Grilling (3)](#grilling) · [Guitar (5)](#guitar) · [Trucking (1)](#trucking) · [Decorations (2)](#decorations)
+**Jump to:** [Kayak (15)](#kayak) · [Fishing tackle (40)](#fishing-tackle) · [Grilling (3)](#grilling) · [Guitar (5)](#guitar) · [Decorations (2)](#decorations)
 
 ---
 
@@ -549,29 +549,13 @@
 
 - **Color:** Cherry Sunburst
 
-#### 2. [PRS SE McCarty 594 Electric Guitar - Vintage Sunburst](https://prsguitars.com/electrics/model/se_mccarty_594)
+#### 2. [PRS SE McCarty 594 Electric Guitar - Black Gold Burst](https://prsguitars.com/electrics/model/se_mccarty_594)
 
-<img src="https://d2zap0z9ahyacn.cloudfront.net/eyJidWNrZXQiOiJwcnNpbWFnZXMiLCJrZXkiOiJndWl0YXItaW1hZ2VzL3NlLW1jY2FydHktNTk0LTIwMjYtYmxhY2stZ29sZC1idXJzdC1ob3Jpem9udGFsLmpwZyIsImVkaXRzIjp7ImpwZWciOnsicXVhbGl0eSI6ODIsInByb2dyZXNzaXZlIjp0cnVlLCJ0cmVsbGlzUXVhbnRpc2F0aW9uIjp0cnVlLCJvdmVyc2hvb3REZXJpbmdpbmciOnRydWUsIm9wdGltaXplU2NhbnMiOnRydWV9LCJyZXNpemUiOnsid2lkdGgiOjE5MjAsImhlaWdodCI6NjYzLCJmaXQiOiJjb3ZlciJ9LCJzaGFycGVuIjp0cnVlfX0=" alt="SE McCarty 594" width="180" />
+<img src="https://d2zap0z9ahyacn.cloudfront.net/eyJidWNrZXQiOiJwcnNpbWFnZXMiLCJrZXkiOiJndWl0YXItaW1hZ2VzL3NlLW1jY2FydHktNTk0LTIwMjYtYmxhY2stZ29sZC1idXJzdC1ob3Jpem9udGFsLmpwZyIsImVkaXRzIjp7ImpwZWciOnsicXVhbGl0eSI6ODIsInByb2dyZXNzaXZlIjp0cnVlLCJ0cmVsbGlzUXVhbnRpc2F0aW9uIjp0cnVlLCJvdmVyc2hvb3REZXJpbmdpbmciOnRydWUsIm9wdGltaXplU2NhbnMiOnRydWV9LCJyZXNpemUiOnsid2lkdGgiOjE5MjAsImhlaWdodCI6NjYzLCJmaXQiOiJjb3ZlciJ9LCJzaGFycGVuIjp0cnVlfX0=" alt="SE McCarty 594 - Black Gold Burst" width="180" />
 
-**$799.20** · [Buy at Sweetwater.com](https://www.sweetwater.com/store/detail/SEMC594BGS--prs-se-mccarty-594-electric-guitar-black-gold-burst?serial=CTII019438) · _Checked 2026-11-23_
+**$799.20** · [Buy at Sweetwater.com](https://www.sweetwater.com/store/detail/SEMC594BGS--prs-se-mccarty-594-electric-guitar-black-gold-burst) · _Checked 2026-11-23_
 
 - **Color:** Black Gold Burst
-
-[↑ Back to top](#2026-x-mas-wishlist)
-
----
-
-## Trucking
-
-### $25+
-
-#### 1. [RubiGrid® V2 2019+ RAM Truck](https://www.bulletpointmountingsolutions.com/products/rubigrid-v2-2019-ram-truck-1500-2500-3500-4500-5500-trx-dash-mount?variant=41335573741683)
-
-<img src="https://www.bulletpointmountingsolutions.com/cdn/shop/files/BulletpointRAMTruckRubiGridv2DashMountwithAMPSBall_400x.jpg?v=1707504925" alt="Truck Grid" width="180" />
-
-**$44.99** · [Buy at bulletpointmountingsolutions.com](https://www.bulletpointmountingsolutions.com/products/rubigrid-v2-2019-ram-truck-1500-2500-3500-4500-5500-trx-dash-mount?variant=41335573741683) · _Checked 2026-11-27_
-
-- **Option:** Base Only with 1 AMPS Ball
 
 [↑ Back to top](#2026-x-mas-wishlist)
 
