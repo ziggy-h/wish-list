@@ -395,10 +395,10 @@
 
 <img src="https://ttiblakemore.com/wp-content/uploads/2020/09/Trout-Runner-195-Cajun-Cricket-WEB-SCALED.png" alt="Road runner" width="180" />
 
-**$3.79** · [Buy at FishUSA.com](https://www.fishusa.com/Road-Runner-Trout-Runner-w-Itty-Bit-SwimR/) · _Checked 2026-11-27_
+**$3.79** · [Buy at FishUSA.com](https://www.fishusa.com/Road-Runner-Trout-Runner-w-Itty-Bit-SwimR/) · _Checked 2026-11-29_
 
 - **Colors:** Glacier, ice out, pink/white, and white
-- **Size:** 1/16 oz.
+- **Size:** 1/32 oz.
 
 #### 13. [BrushPile Jigs Brush Bandit](https://www.brushpilejig.com/brush-bandit)
 
