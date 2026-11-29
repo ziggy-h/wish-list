@@ -889,16 +889,16 @@ categories:
         colors:
           - Cherry Sunburst
       - id: prs-se-mccarty-594
-        name: PRS SE McCarty 594 Electric Guitar - Vintage Sunburst
+        name: PRS SE McCarty 594 Electric Guitar - Black Gold Burst
         url: https://prsguitars.com/electrics/model/se_mccarty_594
         image:
-          alt: SE McCarty 594
+          alt: SE McCarty 594 - Black Gold Burst
           url: https://d2zap0z9ahyacn.cloudfront.net/eyJidWNrZXQiOiJwcnNpbWFnZXMiLCJrZXkiOiJndWl0YXItaW1hZ2VzL3NlLW1jY2FydHktNTk0LTIwMjYtYmxhY2stZ29sZC1idXJzdC1ob3Jpem9udGFsLmpwZyIsImVkaXRzIjp7ImpwZWciOnsicXVhbGl0eSI6ODIsInByb2dyZXNzaXZlIjp0cnVlLCJ0cmVsbGlzUXVhbnRpc2F0aW9uIjp0cnVlLCJvdmVyc2hvb3REZXJpbmdpbmciOnRydWUsIm9wdGltaXplU2NhbnMiOnRydWV9LCJyZXNpemUiOnsid2lkdGgiOjE5MjAsImhlaWdodCI6NjYzLCJmaXQiOiJjb3ZlciJ9LCJzaGFycGVuIjp0cnVlfX0=
         price: 799.2
         retrieved: 2026-11-23
         retailer:
           name: Sweetwater.com
-          url: https://www.sweetwater.com/store/detail/SEMC594BGS--prs-se-mccarty-594-electric-guitar-black-gold-burst?serial=CTII019438
+          url: https://www.sweetwater.com/store/detail/SEMC594BGS--prs-se-mccarty-594-electric-guitar-black-gold-burst
         colors:
           - Black Gold Burst
   - id: trucking
@@ -916,6 +916,8 @@ categories:
           name: bulletpointmountingsolutions.com
           url: https://www.bulletpointmountingsolutions.com/products/rubigrid-v2-2019-ram-truck-1500-2500-3500-4500-5500-trx-dash-mount?variant=41335573741683
         option: Base Only with 1 AMPS Ball
+        purchased: true
+        purchased_date: "2026-11-28"
   - id: decorations
     name: Decorations
     items:
