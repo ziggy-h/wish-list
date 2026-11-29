@@ -2,7 +2,7 @@
 
 <!-- Generated from wishlist.yaml via "npm run render". Do not edit manually. -->
 
-**Jump to:** [Kayak (15)](#kayak) · [Fishing tackle (40)](#fishing-tackle) · [Grilling (3)](#grilling) · [Guitar (5)](#guitar) · [Decorations (2)](#decorations)
+**Jump to:** [Kayak (15)](#kayak) · [Fishing tackle (41)](#fishing-tackle) · [Grilling (3)](#grilling) · [Guitar (5)](#guitar) · [Decorations (2)](#decorations)
 
 ---
 
@@ -160,7 +160,15 @@
 
 ### $10+
 
-#### 1. [Mukai B-Chatter Pink](https://www.amazon.com/dp/B093DXJDY2)
+#### 1. [Mukai B-Chatter Fluorescent Orange](https://www.amazon.com/dp/B09BWT5HW1)
+
+<img src="https://m.media-amazon.com/images/I/21VUdkSLiiL._AC_.jpg" alt="Mukai Chatter Bait Fluorescent Orange" width="180" />
+
+**$17.50** · [Buy at Amazon.com](https://www.amazon.com/dp/B09BWT5HW1) · _Checked 2026-11-28_
+
+- **Color:** Fluorescent Orange
+
+#### 2. [Mukai B-Chatter Pink](https://www.amazon.com/dp/B093DXJDY2)
 
 <img src="https://m.media-amazon.com/images/I/211m85ieOwS._AC_.jpg" alt="Mukai Chatter Bait Pink" width="180" />
 
@@ -168,7 +176,7 @@
 
 - **Color:** Pink
 
-#### 2. [Bottom Magic](https://jackson-quon.com/product/2083/)
+#### 3. [Bottom Magic](https://jackson-quon.com/product/2083/)
 
 <img src="https://s3.ap-northeast-1.amazonaws.com/cdn.jackson-quon.com/wordpress/wp-content/uploads/2019/03/24123039/gal.jpg" alt="Plug" width="180" />
 
@@ -177,13 +185,13 @@
 - **Colors:** Red glow chart pink and about shad iii
 - **Model:** Light tune
 
-#### 3. [Terminal Slim Waterproof Ultimate Tuff Tainer](https://www.flambeauoutdoors.com/terminal-slim-waterproof-ultimate-tuff-tainer)
+#### 4. [Terminal Slim Waterproof Ultimate Tuff Tainer](https://www.flambeauoutdoors.com/terminal-slim-waterproof-ultimate-tuff-tainer)
 
 <img src="https://www.flambeauoutdoors.com/resize/shared/images/product/Screenshot-2023-06-15-at-4.27.07-PM.png?bh=250" alt="Terminal Slim Waterproof Ultimate Tuff Tainer" width="180" />
 
 **$15.27** · [Buy at DicksSportingGoods.com](https://www.dickssportinggoods.com/p/flambeau-terminal-ultimate-slim-waterproof-tuff-tainer-22fmbutrmnlltmttftbx/22fmbutrmnlltmttftbx?sku=24229557&camp=CSE:DSG_2301622352571_PLA_pla-4583383006479164&gclid=6a750d5125ad173be72664643dac8da9&gclsrc=3p.ds&msclkid=6a750d5125ad173be72664643dac8da9) · _Checked 2025-12-07_
 
-#### 4. [X-Rap XR04](https://www.rapala.com/us_en/x-rap?childSku=us-XR04BTR)
+#### 5. [X-Rap XR04](https://www.rapala.com/us_en/x-rap?childSku=us-XR04BTR)
 
 <img src="https://www.rapala.eu/img/940/940/resize/catalog/product/c/f/cf01e8ce7c6cef_qfdi7l5hlp141aj5bfdhlfv13h_95aa090b.png" alt="XR04" width="180" />
 
@@ -192,7 +200,7 @@
 - **Colors:** Yellow perch, glass ghost, brown trout, and brook trout
 - **Size:** 1-1/2''
 
-#### 5. [Mukai B-Chatter Chartreuse](https://www.amazon.com/dp/B096QZTNVC)
+#### 6. [Mukai B-Chatter Chartreuse](https://www.amazon.com/dp/B096QZTNVC)
 
 <img src="https://m.media-amazon.com/images/I/21tAzNNPqTS._AC_.jpg" alt="Mukai Chatter Bait Chartreuse" width="180" />
 
