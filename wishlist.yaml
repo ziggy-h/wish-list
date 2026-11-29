@@ -283,6 +283,19 @@ categories:
           url: https://www.amazon.com/dp/B096QZTNVC
         colors:
           - Chartreuse
+      - id: mukai-b-chatter-fluorescent-orange
+        name: Mukai B-Chatter Fluorescent Orange
+        url: https://www.amazon.com/dp/B09BWT5HW1
+        image:
+          alt: Mukai Chatter Bait Fluorescent Orange
+          url: https://m.media-amazon.com/images/I/21VUdkSLiiL._AC_.jpg
+        price: 17.5
+        retrieved: 2026-11-28
+        retailer:
+          name: Amazon.com
+          url: https://www.amazon.com/dp/B09BWT5HW1
+        colors:
+          - Fluorescent Orange
       - id: rapala-x-rap-xr04
         name: X-Rap XR04
         url: https://www.rapala.com/us_en/x-rap?childSku=us-XR04BTR
