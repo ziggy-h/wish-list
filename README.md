@@ -148,13 +148,13 @@
 
 ### $25+
 
-#### 1. [S133N-7EG 7 inch Sani-Safe™ Narrow, flexible fillet knife with Edge Guard](https://dexteroutdoors.com/dexter-outdoors-s133n-7eg-7-inch-sani-safe-narrow-flexible-fillet-knife-with-edge-guard/)
+#### 1. [S133-7WS1 7 inch Sani-Safe™ flexible fillet knife with sheath](https://dexteroutdoors.com/s133-7ws1-7-inch-sani-safe-flexible-fillet-knife-with-sheath/)
 
-<img src="https://cdn11.bigcommerce.com/s-p47pziauz6/products/290/images/975/S133N-7EG_28313__50389.1755712909.386.513.png?c=1" alt="Sani-Safe Narrow Flexible Fillet Knife" width="180" />
+<img src="https://cdn11.bigcommerce.com/s-p47pziauz6/products/283/images/947/S133-7WS1-19173__66132.1755713135.386.513.png?c=1" alt="Sani-Safe Flexible Fillet Knife with Sheath" width="180" />
 
-**$46.99** · [Buy at DexterOutdoors.com](https://dexteroutdoors.com/dexter-outdoors-s133n-7eg-7-inch-sani-safe-narrow-flexible-fillet-knife-with-edge-guard/) · _Checked 2026-11-28_
+**$42.99** · [Buy at DexterOutdoors.com](https://dexteroutdoors.com/s133-7ws1-7-inch-sani-safe-flexible-fillet-knife-with-sheath/) · _Checked 2026-11-28_
 
-- **Notes:** Use discount code `reed20` for 20% off (~$37.59).
+- **Notes:** Use discount code `reed20` for 20% off (~$34.39).
 
 ---
 
