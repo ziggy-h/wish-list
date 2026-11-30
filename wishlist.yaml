@@ -409,22 +409,6 @@ categories:
           - gold
           - woodtick
         weight: 1/28 oz.
-      - id: jenko-warbird-hand-tied-jigs
-        name: Warbird Hand Tied Jigs
-        url: https://jenkofishing.com/products/warbird-hand-tied-jigs
-        image:
-          alt: Warbird Jig
-          url: https://jenkofishing.com/cdn/shop/products/WarbirdColors.jpg?v=1627656398
-        price: 5.99
-        retrieved: 2026-11-27
-        retailer:
-          name: FishUSA.com
-          url: https://www.fishusa.com/Jenko-Warbird-Hand-Tied-Jigs/
-        colors:
-          - Blue white pink
-          - pink pink white
-          - white white chart
-        size: 1/32 oz.
       - id: mule-burro-bug
         name: Burro Bug
         url: https://www.mulefishing.com/collections/mule-fishing/products/burro-bug

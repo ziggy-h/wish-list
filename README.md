@@ -2,7 +2,7 @@
 
 <!-- Generated from wishlist.yaml via "npm run render". Do not edit manually. -->
 
-**Jump to:** [Kayak (15)](#kayak) · [Fishing tackle (37)](#fishing-tackle) · [Grilling (3)](#grilling) · [Guitar (5)](#guitar) · [Decorations (2)](#decorations)
+**Jump to:** [Kayak (15)](#kayak) · [Fishing tackle (36)](#fishing-tackle) · [Grilling (3)](#grilling) · [Guitar (5)](#guitar) · [Decorations (2)](#decorations)
 
 ---
 
@@ -248,16 +248,7 @@
 - **Colors:** Gold/black, firetiger, and pink/white
 - **Size:** 1/32 oz.
 
-#### 5. [Warbird Hand Tied Jigs](https://jenkofishing.com/products/warbird-hand-tied-jigs)
-
-<img src="https://jenkofishing.com/cdn/shop/products/WarbirdColors.jpg?v=1627656398" alt="Warbird Jig" width="180" />
-
-**$5.99** · [Buy at FishUSA.com](https://www.fishusa.com/Jenko-Warbird-Hand-Tied-Jigs/) · _Checked 2026-11-27_
-
-- **Colors:** Blue white pink, pink pink white, and white white chart
-- **Size:** 1/32 oz.
-
-#### 6. [Burro Bug](https://www.mulefishing.com/collections/mule-fishing/products/burro-bug)
+#### 5. [Burro Bug](https://www.mulefishing.com/collections/mule-fishing/products/burro-bug)
 
 <img src="https://www.mulefishing.com/cdn/shop/products/5612_540x.jpg?v=1678185043" alt="Burro Bug" width="180" />
 
@@ -265,7 +256,7 @@
 
 - **Colors:** GP black flake, pasture fire, and rodeo clown
 
-#### 7. [Bobby Garland Dock Shoot'R Pull Tabs](https://rogerssportinggoods.com/bobby-garland-dock-shootr-pull-tabs-24-pack/)
+#### 6. [Bobby Garland Dock Shoot'R Pull Tabs](https://rogerssportinggoods.com/bobby-garland-dock-shootr-pull-tabs-24-pack/)
 
 <img src="https://cdn11.bigcommerce.com/s-s2ydjd5yv9/images/stencil/400w/attribute_rule_images/48993_source_1667181124.jpg" alt="Pull Tabs" width="180" />
 
@@ -273,7 +264,7 @@
 
 - **Colors:** Holographic scale and natural fin
 
-#### 8. [Original Road Runner Heads](https://ttiblakemore.com/product/road-runner/road-runner-heads/original-road-runner-heads-road-runner-heads/original-road-runner-heads-4pk/)
+#### 7. [Original Road Runner Heads](https://ttiblakemore.com/product/road-runner/road-runner-heads/original-road-runner-heads-road-runner-heads/original-road-runner-heads-4pk/)
 
 <img src="https://ttiblakemore.com/wp-content/uploads/2019/07/033-Web-Scaled.jpg" alt="Road Runner Head" width="180" />
 
