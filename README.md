@@ -340,7 +340,7 @@
 
 **$3.99** · [Buy at MrCrappie.com](https://store.mrcrappie.com/collections/mr-crappie-by-strike-king-lures/products/mr-crappie-slab-slanger) · _Checked 2026-11-27_
 
-- **Color:** Pumpkinseed/chartreuse
+- **Colors:** Pumpkinseed/chartreuse and Glimmer Blue
 
 #### 9. [Micro TRD](https://zmanfishing.com/products/micro-trd)
 
