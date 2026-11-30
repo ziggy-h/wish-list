@@ -2,7 +2,7 @@
 
 <!-- Generated from wishlist.yaml via "npm run render". Do not edit manually. -->
 
-**Jump to:** [Kayak (15)](#kayak) · [Fishing tackle (38)](#fishing-tackle) · [Grilling (3)](#grilling) · [Guitar (5)](#guitar) · [Decorations (2)](#decorations)
+**Jump to:** [Kayak (15)](#kayak) · [Fishing tackle (37)](#fishing-tackle) · [Grilling (3)](#grilling) · [Guitar (5)](#guitar) · [Decorations (2)](#decorations)
 
 ---
 
@@ -265,15 +265,7 @@
 
 - **Colors:** GP black flake, pasture fire, and rodeo clown
 
-#### 7. [Berkley Gulp! Fat Floating Trout Worms](https://www.berkley-fishing.com/products/gulp-fat-floating-trout-worm?variant=42291118473355)
-
-<img src="https://www.berkley-fishing.com/cdn/shop/files/1265859.jpg?v=1713987567&amp;width=600" alt="Trout Worms" width="180" />
-
-**$5.99** · [Buy at FishUSA.com](https://www.fishusa.com/berkley-gulp-2-fat-floating-trout-worm/) · _Checked 2026-11-27_
-
-- **Colors:** Bubblegum, chartreuse, and nightcrawler
-
-#### 8. [Bobby Garland Dock Shoot'R Pull Tabs](https://rogerssportinggoods.com/bobby-garland-dock-shootr-pull-tabs-24-pack/)
+#### 7. [Bobby Garland Dock Shoot'R Pull Tabs](https://rogerssportinggoods.com/bobby-garland-dock-shootr-pull-tabs-24-pack/)
 
 <img src="https://cdn11.bigcommerce.com/s-s2ydjd5yv9/images/stencil/400w/attribute_rule_images/48993_source_1667181124.jpg" alt="Pull Tabs" width="180" />
 
@@ -281,7 +273,7 @@
 
 - **Colors:** Holographic scale and natural fin
 
-#### 9. [Original Road Runner Heads](https://ttiblakemore.com/product/road-runner/road-runner-heads/original-road-runner-heads-road-runner-heads/original-road-runner-heads-4pk/)
+#### 8. [Original Road Runner Heads](https://ttiblakemore.com/product/road-runner/road-runner-heads/original-road-runner-heads-road-runner-heads/original-road-runner-heads-4pk/)
 
 <img src="https://ttiblakemore.com/wp-content/uploads/2019/07/033-Web-Scaled.jpg" alt="Road Runner Head" width="180" />
 

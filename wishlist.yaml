@@ -440,21 +440,6 @@ categories:
           - GP black flake
           - pasture fire
           - rodeo clown
-      - id: berkley-gulp-fat-floating-trout-worms
-        name: Berkley Gulp! Fat Floating Trout Worms
-        url: https://www.berkley-fishing.com/products/gulp-fat-floating-trout-worm?variant=42291118473355
-        image:
-          alt: Trout Worms
-          url: https://www.berkley-fishing.com/cdn/shop/files/1265859.jpg?v=1713987567&width=600
-        price: 5.99
-        retrieved: 2026-11-27
-        retailer:
-          name: FishUSA.com
-          url: https://www.fishusa.com/berkley-gulp-2-fat-floating-trout-worm/
-        colors:
-          - Bubblegum
-          - chartreuse
-          - nightcrawler
       - id: original-road-runner-heads
         name: Original Road Runner Heads
         url: https://ttiblakemore.com/product/road-runner/road-runner-heads/original-road-runner-heads-road-runner-heads/original-road-runner-heads-4pk/
