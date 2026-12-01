@@ -2,7 +2,7 @@
 
 <!-- Generated from wishlist.yaml via "npm run render". Do not edit manually. -->
 
-**Jump to:** [Kayak (15)](#kayak) · [Fishing tackle (35)](#fishing-tackle) · [Grilling (3)](#grilling) · [Guitar (5)](#guitar) · [Decorations (2)](#decorations)
+**Jump to:** [Kayak (15)](#kayak) · [Fishing tackle (36)](#fishing-tackle) · [Grilling (3)](#grilling) · [Guitar (5)](#guitar) · [Decorations (2)](#decorations)
 
 ---
 
@@ -375,7 +375,15 @@
 - **Colors:** Glacier, ice out, pink/white, and white
 - **Size:** 1/32 oz.
 
-#### 13. [Tungsten Bugger 2-Pack](https://widowmakerlures.com/products/tungsten-bugger-2-pack.html)
+#### 13. [Dangly Tail](https://ifishtackle.com/products/dangly-tail?variant=45186402615478)
+
+<img src="https://cdn.shopify.com/s/files/1/0524/0363/4358/files/dangly_tail_white_pearl_5.png?v=1781455019&amp;width=500" alt="Dangly Tail White Pearl" width="180" />
+
+**$3.50** · [Buy at iFishTackle.com](https://ifishtackle.com/products/dangly-tail?variant=45186402615478) · _Checked 2026-11-30_
+
+- **Colors:** White Pearl, Salty Minnow, and Alabama Gold
+
+#### 14. [Tungsten Bugger 2-Pack](https://widowmakerlures.com/products/tungsten-bugger-2-pack.html)
 
 <img src="https://cdn11.bigcommerce.com/s-pcnmu107/images/stencil/500x500/products/216/1290/All_12__44001.1774459147.jpg?c=2" alt="Tungsten Bugger 12 Colors" width="180" />
 
@@ -385,7 +393,7 @@
 - **Size:** 1/32 oz.
 - **Notes:** Also available as the "Bugger Bundle" (2-pack of all 12 colors, $37.99 for 1/32 oz.).
 
-#### 14. [BrushPile Jigs Brush Bandit](https://www.brushpilejig.com/brush-bandit)
+#### 15. [BrushPile Jigs Brush Bandit](https://www.brushpilejig.com/brush-bandit)
 
 <img src="https://static.wixstatic.com/media/8d3322_6a5bd962e5a147a482783949940951cc~mv2.jpg/v1/fill/w_296,h_222,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/8d3322_6a5bd962e5a147a482783949940951cc~mv2.jpg" alt="Brush Bandit" width="180" />
 
@@ -393,7 +401,7 @@
 
 - **Colors:** Glow blue, glow chartreuse, glow pink, and orange sunrise
 
-#### 15. [Crawdad Orange Tungsten Pine Squirrel Leech Jig](https://www.etsy.com/listing/1853512855/pine-squirrel-leech-size-10-crawdad)
+#### 16. [Crawdad Orange Tungsten Pine Squirrel Leech Jig](https://www.etsy.com/listing/1853512855/pine-squirrel-leech-size-10-crawdad)
 
 <img src="https://i.etsystatic.com/49399853/r/il/ac00ba/6543450288/il_1588xN.6543450288_8h2f.jpg" alt="Crawdad Leech Jig" width="180" />
 
@@ -402,7 +410,7 @@
 - **Size:** 10
 - **Quantity:** 3
 
-#### 16. [Olive Tungsten Pine Squirrel Leech Jig](https://www.etsy.com/listing/1839322144/pine-squirrel-leech-size-10-olive)
+#### 17. [Olive Tungsten Pine Squirrel Leech Jig](https://www.etsy.com/listing/1839322144/pine-squirrel-leech-size-10-olive)
 
 <img src="https://i.etsystatic.com/49399853/r/il/60f878/6543487454/il_1588xN.6543487454_ksb6.jpg" alt="Olive Leech Jig" width="180" />
 
@@ -411,7 +419,7 @@
 - **Size:** 10
 - **Quantity:** 3
 
-#### 17. [Olive Tungsten Pine Squirrel Rubber Leg Leech](https://www.etsy.com/listing/1839932946/pine-squirrel-rubber-leg-leech-size-10)
+#### 18. [Olive Tungsten Pine Squirrel Rubber Leg Leech](https://www.etsy.com/listing/1839932946/pine-squirrel-rubber-leg-leech-size-10)
 
 <img src="https://i.etsystatic.com/49399853/r/il/a8d5e7/6594353529/il_1588xN.6594353529_4ueg.jpg" alt="Olive Pine Squirrel Rubber Leg Leech" width="180" />
 
@@ -420,7 +428,7 @@
 - **Size:** 10
 - **Quantity:** 3
 
-#### 18. [Roro Swimbait Micro Finesse 1.6″](https://rorolure.com/products/roro-swimbait-micro-finesse-1-6)
+#### 19. [Roro Swimbait Micro Finesse 1.6″](https://rorolure.com/products/roro-swimbait-micro-finesse-1-6)
 
 <img src="https://rorolure.com/cdn/shop/products/softBait05_590x.png?v=1642036746" alt="Swimbait" width="180" />
 
@@ -428,7 +436,7 @@
 
 - **Colors:** A, c, k, g, p, and q
 
-#### 19. [Tungsten Dropper](https://widowmakerlures.com/products/tungsten-dropper.html)
+#### 20. [Tungsten Dropper](https://widowmakerlures.com/products/tungsten-dropper.html)
 
 <img src="https://cdn11.bigcommerce.com/s-pcnmu107/images/stencil/160w/products/97/396/Dropper_Colors__30046.1660651623.jpg?c=2" alt="Dropper" width="180" />
 
