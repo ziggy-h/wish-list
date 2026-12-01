@@ -2,7 +2,7 @@
 
 <!-- Generated from wishlist.yaml via "npm run render". Do not edit manually. -->
 
-**Jump to:** [Kayak (15)](#kayak) · [Fishing tackle (37)](#fishing-tackle) · [Grilling (3)](#grilling) · [Guitar (5)](#guitar) · [Decorations (2)](#decorations)
+**Jump to:** [Kayak (15)](#kayak) · [Fishing tackle (38)](#fishing-tackle) · [Grilling (3)](#grilling) · [Guitar (5)](#guitar) · [Decorations (2)](#decorations)
 
 ---
 
@@ -123,6 +123,20 @@
 ---
 
 ## Fishing tackle
+
+### $100+
+
+#### 1. [FishUSA Flagship Ultralight Spinning Rod](https://www.fishusa.com/FishUSA-Ultralight-Spinning-Rods/)
+
+<img src="https://cdn11.bigcommerce.com/s-s2ydjd5yv9/images/stencil/500w/attribute_rule_images/106639_source_1736361953.jpg?compression=lossy" alt="FishUSA Flagship Ultralight Spinning Rod FFSHIP-UL-601UL" width="180" />
+
+**$109.99** · [Buy at FishUSA.com](https://www.fishusa.com/FishUSA-Ultralight-Spinning-Rods/) · _Checked 2026-11-30_
+
+- **Size:** 6'0" (1-piece)
+- **Model:** FFSHIP-UL-601UL
+- **Power:** Ultralight
+
+---
 
 ### $50+
 
