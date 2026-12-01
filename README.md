@@ -2,7 +2,7 @@
 
 <!-- Generated from wishlist.yaml via "npm run render". Do not edit manually. -->
 
-**Jump to:** [Kayak (15)](#kayak) · [Fishing tackle (36)](#fishing-tackle) · [Grilling (3)](#grilling) · [Guitar (5)](#guitar) · [Decorations (2)](#decorations)
+**Jump to:** [Kayak (15)](#kayak) · [Fishing tackle (35)](#fishing-tackle) · [Grilling (3)](#grilling) · [Guitar (5)](#guitar) · [Decorations (2)](#decorations)
 
 ---
 
@@ -427,17 +427,7 @@
 
 - **Colors:** A, c, k, g, p, and q
 
-#### 19. [Jiggy Flash Woolly Bugger](https://www.etsy.com/listing/1827968040/jiggy-flash-woolly-bugger-streamer-flies?click_key=9f711e4c9058045bbae7d2b606970c2739e1474a%3A1827968040&click_sum=920bf42d&ref=related-2&sts=1&variation0=4972842143&variation1=4972842145)
-
-<img src="https://i.etsystatic.com/15780174/r/il/f6e942/6613153960/il_794xN.6613153960_jewa.jpg" alt="Woolly Bugger" width="180" />
-
-**$2.19** · [Buy at Etsy.com](https://www.etsy.com/listing/1827968040/jiggy-flash-woolly-bugger-streamer-flies?click_key=9f711e4c9058045bbae7d2b606970c2739e1474a%3A1827968040&click_sum=920bf42d&ref=related-2&sts=1&variation0=4972842143&variation1=4972842145) · _Checked 2025-12-11_
-
-- **Colors:** White, black, olive, and brown
-- **Size:** 10
-- **Quantity:** 3
-
-#### 20. [Tungsten Dropper](https://widowmakerlures.com/products/tungsten-dropper.html)
+#### 19. [Tungsten Dropper](https://widowmakerlures.com/products/tungsten-dropper.html)
 
 <img src="https://cdn11.bigcommerce.com/s-pcnmu107/images/stencil/160w/products/97/396/Dropper_Colors__30046.1660651623.jpg?c=2" alt="Dropper" width="180" />
 
