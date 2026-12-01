@@ -375,22 +375,23 @@
 - **Colors:** Glacier, ice out, pink/white, and white
 - **Size:** 1/32 oz.
 
-#### 13. [BrushPile Jigs Brush Bandit](https://www.brushpilejig.com/brush-bandit)
+#### 13. [Tungsten Bugger 2-Pack](https://widowmakerlures.com/products/tungsten-bugger-2-pack.html)
+
+<img src="https://cdn11.bigcommerce.com/s-pcnmu107/images/stencil/500x500/products/216/1290/All_12__44001.1774459147.jpg?c=2" alt="Tungsten Bugger 12 Colors" width="180" />
+
+**$3.39** · [Buy at WidowMakerLures.com](https://widowmakerlures.com/products/tungsten-bugger-2-pack.html) · _Checked 2026-11-30_
+
+- **Colors:** Pink/white, red/yellow, and yellow/black
+- **Size:** 1/32 oz.
+- **Notes:** Also available as the "Bugger Bundle" (2-pack of all 12 colors, $37.99 for 1/32 oz.).
+
+#### 14. [BrushPile Jigs Brush Bandit](https://www.brushpilejig.com/brush-bandit)
 
 <img src="https://static.wixstatic.com/media/8d3322_6a5bd962e5a147a482783949940951cc~mv2.jpg/v1/fill/w_296,h_222,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/8d3322_6a5bd962e5a147a482783949940951cc~mv2.jpg" alt="Brush Bandit" width="180" />
 
 **$3.29** · [Buy at FishUSA.com](https://www.fishusa.com/BrushPile-Jigs-Bandit-Soft-Bait/) · _Checked 2026-11-27_
 
 - **Colors:** Glow blue, glow chartreuse, glow pink, and orange sunrise
-
-#### 14. [Tungsten Bugger 2-Pack](https://widowmakerlures.com/products/tungsten-bugger-2-pack.html)
-
-<img src="https://cdn11.bigcommerce.com/s-pcnmu107/images/stencil/160w/products/216/1092/Colalge_all_6__42278.1730214311.jpg?c=2" alt="Bugger" width="180" />
-
-**$3.19** · [Buy at WidowMakerLures.com](https://widowmakerlures.com/products/tungsten-bugger-2-pack.html) · _Checked 2026-11-27_
-
-- **Colors:** Pink/white, red/yellow, and yellow/black
-- **Size:** 1/32 oz.
 
 #### 15. [Crawdad Orange Tungsten Pine Squirrel Leech Jig](https://www.etsy.com/listing/1853512855/pine-squirrel-leech-size-10-crawdad)
 
