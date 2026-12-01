@@ -767,6 +767,21 @@ categories:
           - White Pearl
           - Salty Minnow
           - Alabama Gold
+      - id: ifish-bg-1-micro-jig-head-1-5g
+        name: BG-1 micro jig head - 1.5 g
+        url: https://ifishtackle.com/products/bg-1-micro-jig-head-1-5-g
+        image:
+          alt: BG-1 Micro Jig Head 1.5 g
+          url: https://cdn.shopify.com/s/files/1/0524/0363/4358/files/n_1.5_10.png?v=1755698647&width=500
+        price: 4
+        retrieved: 2026-11-30
+        retailer:
+          name: iFishTackle.com
+          url: https://ifishtackle.com/products/bg-1-micro-jig-head-1-5-g
+        colors:
+          - Black
+          - Silver
+        weight: 1.5 g
   - id: grilling
     name: Grilling
     items:
