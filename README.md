@@ -124,20 +124,6 @@
 
 ## Fishing tackle
 
-### $100+
-
-#### 1. [FishUSA Flagship Ultralight Spinning Rod](https://www.fishusa.com/FishUSA-Ultralight-Spinning-Rods/)
-
-<img src="https://cdn11.bigcommerce.com/s-s2ydjd5yv9/images/stencil/500w/attribute_rule_images/106639_source_1736361953.jpg?compression=lossy" alt="FishUSA Flagship Ultralight Spinning Rod FFSHIP-UL-601UL" width="180" />
-
-**$109.99** · [Buy at FishUSA.com](https://www.fishusa.com/FishUSA-Ultralight-Spinning-Rods/) · _Checked 2026-11-30_
-
-- **Size:** 6'0" (1-piece)
-- **Model:** FFSHIP-UL-601UL
-- **Power:** Ultralight
-
----
-
 ### $50+
 
 #### 1. [Scheels Outfitters Daiwa Tournament LT Spinning Reel](https://www.scheels.com/p/04317844819?queryID=449f85c78c9d2dcd)
@@ -157,6 +143,16 @@
 - **Size:** 6 foot 6 inches
 - **Power:** Light
 - **Action:** Fast
+
+#### 3. [FishUSA Flagship Ultralight Spinning Rod](https://www.fishusa.com/FishUSA-Ultralight-Spinning-Rods/)
+
+<img src="https://cdn11.bigcommerce.com/s-s2ydjd5yv9/images/stencil/500w/attribute_rule_images/106639_source_1736361953.jpg?compression=lossy" alt="FishUSA Flagship Ultralight Spinning Rod FFSHIP-UL-601UL" width="180" />
+
+**$82.49** · [Buy at FishUSA.com](https://www.fishusa.com/FishUSA-Ultralight-Spinning-Rods/) · _Checked 2026-11-30_
+
+- **Size:** 6'0" (1-piece)
+- **Model:** FFSHIP-UL-601UL
+- **Power:** Ultralight
 
 ---
 
