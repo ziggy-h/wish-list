@@ -796,6 +796,19 @@ categories:
         size: 6'0" (1-piece)
         model: FFSHIP-UL-601UL
         power: Ultralight
+      - id: tru-turn-gold-aberdeen-hooks-888bl
+        name: Tru-Turn Gold Aberdeen Hooks
+        url: https://www.basspro.com/p/tru-turn-gold-aberdeen-hooks-model-888bl
+        image:
+          alt: Tru-Turn Gold Aberdeen Hooks 888BL
+          url: https://assets.basspro.com/image/upload/b_rgb:FFFFFF,c_pad,dpr_1.0,f_auto,h_500,q_auto,w_800/c_pad,h_500,w_800/v1/ProductImages/100/master1_1302062220_main
+        price: 7.29
+        retrieved: 2026-12-02
+        retailer:
+          name: BassPro.com
+          url: https://www.basspro.com/p/tru-turn-gold-aberdeen-hooks-model-888bl
+        size: "4"
+        model: 888BL
   - id: grilling
     name: Grilling
     items:

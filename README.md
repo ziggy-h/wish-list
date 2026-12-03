@@ -2,7 +2,7 @@
 
 <!-- Generated from wishlist.yaml via "npm run render". Do not edit manually. -->
 
-**Jump to:** [Kayak (15)](#kayak) · [Fishing tackle (38)](#fishing-tackle) · [Grilling (3)](#grilling) · [Guitar (5)](#guitar) · [Decorations (2)](#decorations)
+**Jump to:** [Kayak (15)](#kayak) · [Fishing tackle (39)](#fishing-tackle) · [Grilling (3)](#grilling) · [Guitar (5)](#guitar) · [Decorations (2)](#decorations)
 
 ---
 
@@ -249,7 +249,16 @@
 - **Colors:** Fruit fly, glo white, gold, and woodtick
 - **Weight:** 1/28 oz.
 
-#### 4. [Tungsten Jig Heads](https://widowmakerlures.com/products/tungsten-jig-heads-pack.html)
+#### 4. [Tru-Turn Gold Aberdeen Hooks](https://www.basspro.com/p/tru-turn-gold-aberdeen-hooks-model-888bl)
+
+<img src="https://assets.basspro.com/image/upload/b_rgb:FFFFFF,c_pad,dpr_1.0,f_auto,h_500,q_auto,w_800/c_pad,h_500,w_800/v1/ProductImages/100/master1_1302062220_main" alt="Tru-Turn Gold Aberdeen Hooks 888BL" width="180" />
+
+**$7.29** · [Buy at BassPro.com](https://www.basspro.com/p/tru-turn-gold-aberdeen-hooks-model-888bl) · _Checked 2026-12-02_
+
+- **Size:** 4
+- **Model:** 888BL
+
+#### 5. [Tungsten Jig Heads](https://widowmakerlures.com/products/tungsten-jig-heads-pack.html)
 
 <img src="https://cdn11.bigcommerce.com/s-pcnmu107/images/stencil/160w/products/198/954/All_3_colors_copy__02689.1698245574.jpg?c=2" alt="Jig head" width="180" />
 
@@ -258,7 +267,7 @@
 - **Colors:** Gold/black, firetiger, and pink/white
 - **Size:** 1/32 oz.
 
-#### 5. [Burro Bug](https://www.mulefishing.com/collections/mule-fishing/products/burro-bug)
+#### 6. [Burro Bug](https://www.mulefishing.com/collections/mule-fishing/products/burro-bug)
 
 <img src="https://www.mulefishing.com/cdn/shop/products/5612_540x.jpg?v=1678185043" alt="Burro Bug" width="180" />
 
@@ -266,7 +275,7 @@
 
 - **Colors:** GP black flake, pasture fire, and rodeo clown
 
-#### 6. [Bobby Garland Dock Shoot'R Pull Tabs](https://rogerssportinggoods.com/bobby-garland-dock-shootr-pull-tabs-24-pack/)
+#### 7. [Bobby Garland Dock Shoot'R Pull Tabs](https://rogerssportinggoods.com/bobby-garland-dock-shootr-pull-tabs-24-pack/)
 
 <img src="https://cdn11.bigcommerce.com/s-s2ydjd5yv9/images/stencil/400w/attribute_rule_images/48993_source_1667181124.jpg" alt="Pull Tabs" width="180" />
 
@@ -274,7 +283,7 @@
 
 - **Colors:** Holographic scale and natural fin
 
-#### 7. [Original Road Runner Heads](https://ttiblakemore.com/product/road-runner/road-runner-heads/original-road-runner-heads-road-runner-heads/original-road-runner-heads-4pk/)
+#### 8. [Original Road Runner Heads](https://ttiblakemore.com/product/road-runner/road-runner-heads/original-road-runner-heads-road-runner-heads/original-road-runner-heads-4pk/)
 
 <img src="https://ttiblakemore.com/wp-content/uploads/2019/07/033-Web-Scaled.jpg" alt="Road Runner Head" width="180" />
 
