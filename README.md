@@ -2,7 +2,7 @@
 
 <!-- Generated from wishlist.yaml via "npm run render". Do not edit manually. -->
 
-**Jump to:** [Kayak (15)](#kayak) · [Fishing tackle (39)](#fishing-tackle) · [Grilling (3)](#grilling) · [Guitar (5)](#guitar) · [Decorations (2)](#decorations)
+**Jump to:** [Kayak (15)](#kayak) · [Fishing tackle (39)](#fishing-tackle) · [Grilling (3)](#grilling) · [Guitar (5)](#guitar) · [Decorations (2)](#decorations) · [Electronics (1)](#electronics)
 
 ---
 
@@ -584,5 +584,21 @@
 **$15.99** · [Buy at Walmart.com](https://www.walmart.com/ip/Sublime-Music-Poster-Everything-Under-The-Sun-Album-Cover-Sun-Fish-Size-24-x-36/16664905999?wmlspartner=wlpa&selectedSellerId=7804&wmlspartner=wlpa&cn=FY25-ENTP-PMAX_cnv_dps_dsn_dis_ad_entp_e_n&gclsrc=aw.ds&adid=2222222229716664905999_7804_6736816237_21407473164&wl0=&wl1=g&wl2=c&wl3=&wl4=&wl5=9019031&wl6=&wl7=&wl8=&wl9=pla&wl10=115068638&wl11=online&wl12=16664905999_7804&veh=sem&gad_source=1&gad_campaignid=21690411341&gbraid=0AAAAADmfBIq2WWpyBBdtAp3mnaTtI987w&gclid=EAIaIQobChMI_IPHzrSfmAMV1jhECB3hHjQxEAQYAyABEgJUo_D_BwE) · _Checked 2026-11-23_
 
 - **Size:** Premium 24 inches by 36 inches
+
+[↑ Back to top](#2026-x-mas-wishlist)
+
+---
+
+## Electronics
+
+### $50+
+
+#### 1. [DJI Mic Mini (2 TX + 1 RX + Charging Case)](https://www.dji.com/mic-mini)
+
+<img src="https://m.media-amazon.com/images/I/41DQ6v6fKFL._AC_.jpg" alt="DJI Mic Mini (2 TX + 1 RX + Charging Case)" width="180" />
+
+**$99.00** · [Buy at Amazon.com](https://www.amazon.com/dp/B0DDL8WGH5) · _Checked 2026-12-03_
+
+- **Option:** 2 TX + 1 RX + Charging Case
 
 [↑ Back to top](#2026-x-mas-wishlist)
