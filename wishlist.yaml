@@ -958,3 +958,18 @@ categories:
           name: Walmart.com
           url: https://www.walmart.com/ip/Sublime-Music-Poster-Everything-Under-The-Sun-Album-Cover-Sun-Fish-Size-24-x-36/16664905999?wmlspartner=wlpa&selectedSellerId=7804&wmlspartner=wlpa&cn=FY25-ENTP-PMAX_cnv_dps_dsn_dis_ad_entp_e_n&gclsrc=aw.ds&adid=2222222229716664905999_7804_6736816237_21407473164&wl0=&wl1=g&wl2=c&wl3=&wl4=&wl5=9019031&wl6=&wl7=&wl8=&wl9=pla&wl10=115068638&wl11=online&wl12=16664905999_7804&veh=sem&gad_source=1&gad_campaignid=21690411341&gbraid=0AAAAADmfBIq2WWpyBBdtAp3mnaTtI987w&gclid=EAIaIQobChMI_IPHzrSfmAMV1jhECB3hHjQxEAQYAyABEgJUo_D_BwE
         size: Premium 24 inches by 36 inches
+  - id: electronics
+    name: Electronics
+    items:
+      - id: dji-mic-mini-2tx-1rx-case
+        name: DJI Mic Mini (2 TX + 1 RX + Charging Case)
+        url: https://www.dji.com/mic-mini
+        image:
+          alt: DJI Mic Mini (2 TX + 1 RX + Charging Case)
+          url: https://m.media-amazon.com/images/I/41DQ6v6fKFL._AC_.jpg
+        price: 99
+        retrieved: 2026-12-03
+        retailer:
+          name: Amazon.com
+          url: https://www.amazon.com/dp/B0DDL8WGH5
+        option: 2 TX + 1 RX + Charging Case
