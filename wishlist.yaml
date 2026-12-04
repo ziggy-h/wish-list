@@ -193,18 +193,6 @@ categories:
   - id: fishing-tackle
     name: Fishing tackle
     items:
-      - id: scheels-daiwa-tournament-lt-spinning-reel
-        name: Scheels Outfitters Daiwa Tournament LT Spinning Reel
-        url: https://www.scheels.com/p/04317844819?queryID=449f85c78c9d2dcd
-        image:
-          alt: Reel
-          url: https://cdn.media.amplience.net/i/scheelspoc/04317818809?w=500&h=500&fmt=auto&v=1
-        price: 99.99
-        retrieved: 2026-11-23
-        retailer:
-          name: Scheels.com
-          url: https://www.scheels.com/p/04317844819?queryID=449f85c78c9d2dcd
-        model: "1000"
       - id: fishusa-flagship-bfs-casting-rod
         name: FishUSA Flagship BFS Casting Rod
         url: https://www.fishusa.com/FishUSA-Flagship-BFS-Casting-Rod/
@@ -627,8 +615,6 @@ categories:
           url: https://www.fishusa.com/13-fishing-bernie-superior-soft-plastics/
         colors:
           - Black magic
-          - radioactive pickle
-          - snozberry
           - white no. 1
       - id: 13-fishing-coconut-crab
         name: Coconut Crab

@@ -2,7 +2,7 @@
 
 <!-- Generated from wishlist.yaml via "npm run render". Do not edit manually. -->
 
-**Jump to:** [Kayak (15)](#kayak) · [Fishing tackle (39)](#fishing-tackle) · [Grilling (3)](#grilling) · [Guitar (5)](#guitar) · [Decorations (2)](#decorations) · [Electronics (1)](#electronics)
+**Jump to:** [Kayak (15)](#kayak) · [Fishing tackle (38)](#fishing-tackle) · [Grilling (3)](#grilling) · [Guitar (5)](#guitar) · [Decorations (2)](#decorations) · [Electronics (1)](#electronics)
 
 ---
 
@@ -126,15 +126,7 @@
 
 ### $50+
 
-#### 1. [Scheels Outfitters Daiwa Tournament LT Spinning Reel](https://www.scheels.com/p/04317844819?queryID=449f85c78c9d2dcd)
-
-<img src="https://cdn.media.amplience.net/i/scheelspoc/04317818809?w=500&amp;h=500&amp;fmt=auto&amp;v=1" alt="Reel" width="180" />
-
-**$99.99** · [Buy at Scheels.com](https://www.scheels.com/p/04317844819?queryID=449f85c78c9d2dcd) · _Checked 2026-11-23_
-
-- **Model:** 1000
-
-#### 2. [FishUSA Flagship BFS Casting Rod](https://www.fishusa.com/FishUSA-Flagship-BFS-Casting-Rod/)
+#### 1. [FishUSA Flagship BFS Casting Rod](https://www.fishusa.com/FishUSA-Flagship-BFS-Casting-Rod/)
 
 <img src="https://cdn11.bigcommerce.com/s-s2ydjd5yv9/images/stencil/1280w/products/16617/54667/BFS-Variant__11513.1739218380.jpg?c=1" alt="Rod" width="180" />
 
@@ -144,7 +136,7 @@
 - **Power:** Light
 - **Action:** Fast
 
-#### 3. [FishUSA Flagship Ultralight Spinning Rod](https://www.fishusa.com/FishUSA-Ultralight-Spinning-Rods/)
+#### 2. [FishUSA Flagship Ultralight Spinning Rod](https://www.fishusa.com/FishUSA-Ultralight-Spinning-Rods/)
 
 <img src="https://cdn11.bigcommerce.com/s-s2ydjd5yv9/images/stencil/500w/attribute_rule_images/106639_source_1736361953.jpg?compression=lossy" alt="FishUSA Flagship Ultralight Spinning Rod FFSHIP-UL-601UL" width="180" />
 
@@ -384,7 +376,7 @@
 
 **$3.99** · [Buy at FishUSA.com](https://www.fishusa.com/13-fishing-bernie-superior-soft-plastics/) · _Checked 2026-11-27_
 
-- **Colors:** Black magic, radioactive pickle, snozberry, and white no. 1
+- **Colors:** Black magic and white no. 1
 
 #### 12. [Coconut Crab](https://www.rapala.com/us_en/coconut-crab)
 
