@@ -69,7 +69,8 @@
         },
         "items": {
           "type": "array",
-          "description": "Items belonging to this category.",
+          "minItems": 1,
+          "description": "Items belonging to this category. Categories with no items must be removed.",
           "items": {
             "$ref": "#/$defs/item"
           }
@@ -130,9 +131,18 @@
               "minLength": 1
             },
             "url": {
-              "type": "string",
-              "format": "uri",
-              "pattern": "^https?://"
+              "oneOf": [
+                {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https?://"
+                },
+                {
+                  "type": "string",
+                  "pattern": "^images/[a-z0-9._/-]+\\.(?:png|jpe?g|gif|webp|avif)$"
+                }
+              ],
+              "description": "Direct https:// image URL or relative repo asset path under images/."
             }
           }
         },

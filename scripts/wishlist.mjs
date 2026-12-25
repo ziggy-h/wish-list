@@ -56,12 +56,24 @@ export function isValidIsoDate(value) {
 }
 
 /**
+ * Check whether an image URL is a valid relative local repo asset path under images/.
+ * @param {string} value
+ * @returns {boolean}
+ */
+export function isLocalImagePath(value) {
+  if (typeof value !== 'string') return false;
+  if (!/^images\/[a-z0-9._/-]+\.(?:png|jpe?g|gif|webp|avif)$/i.test(value)) return false;
+  return !value.split('/').includes('..');
+}
+
+/**
  * Validate wishlist data against the JSON Schema and semantic invariants.
  * @param {unknown} data
  * @param {object} [schema]
+ * @param {{ repoRoot?: string | null }} [options]
  * @returns {{ valid: boolean, errors: string[] }}
  */
-export function validateWishlist(data, schema = loadSchema()) {
+export function validateWishlist(data, schema = loadSchema(), { repoRoot = null } = {}) {
   const ajv = new Ajv2020({ allErrors: true, strict: false });
   addFormats(ajv);
   const validate = ajv.compile(schema);
@@ -95,7 +107,7 @@ export function validateWishlist(data, schema = loadSchema()) {
     errors.push(`Final price tier "${lastTier.label}" must have min: 0 (got ${lastTier.min})`);
   }
 
-  // Semantic check 2: unique category IDs/names and globally unique item IDs.
+  // Semantic check 2: unique category IDs/names, non-empty categories, and globally unique item IDs.
   const seenCategoryIds = new Set();
   const seenCategoryNames = new Set();
   const seenItemIds = new Map();
@@ -110,6 +122,10 @@ export function validateWishlist(data, schema = loadSchema()) {
       errors.push(`Duplicate category name: "${category.name}"`);
     }
     seenCategoryNames.add(category.name);
+
+    if (category.items.length === 0) {
+      errors.push(`Category "${category.id}" has no items and must be removed`);
+    }
 
     for (const item of category.items) {
       if (seenItemIds.has(item.id)) {
@@ -142,6 +158,16 @@ export function validateWishlist(data, schema = loadSchema()) {
         errors.push(
           `Item "${item.id}" image.url contains trailing srcset width descriptor: ${item.image.url}`,
         );
+      }
+      if (item.image.url.startsWith('images/')) {
+        if (!isLocalImagePath(item.image.url)) {
+          errors.push(`Item "${item.id}" has invalid local image.url path: ${item.image.url}`);
+        } else if (repoRoot) {
+          const absImg = path.resolve(repoRoot, item.image.url);
+          if (!fs.existsSync(absImg) || !fs.statSync(absImg).isFile()) {
+            errors.push(`Item "${item.id}" local image file does not exist: ${item.image.url}`);
+          }
+        }
       }
 
       if (item.colors) {
@@ -632,27 +658,240 @@ async function readLeadingBytes(res, maxBytes = 64) {
   return out;
 }
 
+const CAMO_ACCEPT_PROFILES = [
+  { name: 'browser', accept: 'image/avif,image/webp,image/apng,image/*,*/*;q=0.8' },
+  { name: 'fallback', accept: 'image/webp,image/png,image/jpeg,image/*;q=0.8,*/*;q=0.5' },
+];
+
+function decodeHtmlAttr(value) {
+  return String(value)
+    .replaceAll('&amp;', '&')
+    .replaceAll('&quot;', '"')
+    .replaceAll('&lt;', '<')
+    .replaceAll('&gt;', '>');
+}
+
 /**
- * Test whether a single image URL is reachable and serves a valid image response.
+ * Resolve external image URLs to their signed GitHub Camo proxy URLs via GitHub's Markdown API.
+ * @param {string[]} urls
+ * @param {{
+ *   timeoutMs?: number,
+ *   fetchImpl?: typeof fetch,
+ *   apiBaseUrl?: string,
+ *   token?: string | null,
+ * }} [options]
+ * @returns {Promise<{ map: Map<string, string>, error: string | null }>}
+ */
+export async function resolveGitHubCamoUrls(
+  urls,
+  {
+    timeoutMs = DEFAULT_IMAGE_TIMEOUT_MS,
+    fetchImpl = fetch,
+    apiBaseUrl = 'https://api.github.com',
+    token = process.env.GITHUB_TOKEN || process.env.GH_TOKEN || null,
+  } = {},
+) {
+  const uniqueExternal = [...new Set(urls.filter((u) => /^https?:\/\//i.test(u)))];
+  const map = new Map();
+  if (uniqueExternal.length === 0) {
+    return { map, error: null };
+  }
+
+  const markdown = uniqueExternal
+    .map((u) => `<img src="${escapeHtmlAttr(u)}" />`)
+    .join('\n');
+
+  const headers = {
+    accept: 'application/vnd.github+json',
+    'content-type': 'application/json',
+    'user-agent': IMAGE_USER_AGENT,
+  };
+  if (token) {
+    headers.authorization = `Bearer ${token}`;
+  }
+
+  try {
+    const res = await fetchImpl(`${apiBaseUrl}/markdown`, {
+      method: 'POST',
+      headers,
+      body: JSON.stringify({ text: markdown, mode: 'gfm' }),
+      signal: AbortSignal.timeout(timeoutMs),
+    });
+
+    if (!res.ok) {
+      return { map, error: `GitHub Markdown API HTTP ${res.status}` };
+    }
+
+    const html = await res.text();
+    const imgTagPattern = /<img\b[^>]*>/gi;
+    let tagMatch;
+    while ((tagMatch = imgTagPattern.exec(html)) !== null) {
+      const tag = tagMatch[0];
+      const srcMatch = tag.match(/\bsrc="(https:\/\/camo\.githubusercontent\.com\/[^"]+)"/i);
+      const canonMatch = tag.match(/\bdata-canonical-src="([^"]+)"/i);
+      if (srcMatch && canonMatch) {
+        map.set(decodeHtmlAttr(canonMatch[1]), decodeHtmlAttr(srcMatch[1]));
+      }
+    }
+
+    return { map, error: null };
+  } catch (err) {
+    const message = err instanceof Error ? err.message : String(err);
+    return { map, error: `GitHub Markdown API error: ${message}` };
+  }
+}
+
+async function readShortErrorText(res, maxBytes = 160) {
+  const bytes = await readLeadingBytes(res, maxBytes);
+  if (!bytes || bytes.length === 0) return '';
+  return new TextDecoder('utf-8', { fatal: false }).decode(bytes).trim().replace(/\s+/g, ' ');
+}
+
+async function verifyImageResponse(res, methodUsed, labelPrefix = '') {
+  const contentType = (res.headers?.get('content-type') || '').split(';')[0].trim().toLowerCase();
+
+  if (!res.ok) {
+    const detail = labelPrefix ? await readShortErrorText(res) : '';
+    if (!labelPrefix && res.body && typeof res.body.cancel === 'function') {
+      await res.body.cancel().catch(() => {});
+    }
+    return {
+      ok: false,
+      status: res.status,
+      contentType: contentType || null,
+      method: methodUsed,
+      reason: `${labelPrefix}HTTP ${res.status}${detail ? ` (${detail})` : ''}`,
+    };
+  }
+
+  if (contentType && !contentType.startsWith('image/')) {
+    if (res.body && typeof res.body.cancel === 'function') {
+      await res.body.cancel().catch(() => {});
+    }
+    return {
+      ok: false,
+      status: res.status,
+      contentType,
+      method: methodUsed,
+      reason: `${labelPrefix}Non-image content-type: ${contentType}`,
+    };
+  }
+
+  const leadingBytes = await readLeadingBytes(res, 64);
+  if (leadingBytes !== null) {
+    if (leadingBytes.length === 0) {
+      return {
+        ok: false,
+        status: res.status,
+        contentType: contentType || null,
+        method: methodUsed,
+        reason: `${labelPrefix}Empty image response body`,
+      };
+    }
+    const detectedMime = detectImageMime(leadingBytes);
+    if (!detectedMime) {
+      return {
+        ok: false,
+        status: res.status,
+        contentType: contentType || null,
+        method: methodUsed,
+        reason: `${labelPrefix}Unrecognized or non-image payload bytes`,
+      };
+    }
+    const normalizedHeader = normalizeImageMime(contentType);
+    if (normalizedHeader && normalizedHeader !== detectedMime) {
+      return {
+        ok: false,
+        status: res.status,
+        contentType,
+        method: methodUsed,
+        reason: `${labelPrefix}Content-Type mismatch: header ${contentType} does not match detected ${detectedMime}`,
+      };
+    }
+  }
+
+  return {
+    ok: true,
+    status: res.status,
+    contentType: contentType || null,
+    method: methodUsed,
+    reason: null,
+  };
+}
+
+/**
+ * Test whether a single image URL (or local repo asset path) is reachable and serves valid image bytes.
  * Fetches leading bytes to verify image magic bytes and Content-Type consistency
- * (catching soft-404 HTML pages and placeholder fallbacks with mismatched MIME headers).
+ * (catching soft-404 HTML pages, placeholder fallbacks with mismatched MIME headers,
+ * and GitHub Camo upstream proxy failures such as HTTP 502 from CDN rate limits).
  * @param {string} url
- * @param {{ timeoutMs?: number, fetchImpl?: typeof fetch }} [options]
+ * @param {{
+ *   timeoutMs?: number,
+ *   fetchImpl?: typeof fetch,
+ *   camoUrl?: string | null,
+ *   repoRoot?: string,
+ * }} [options]
  */
 export async function checkImageUrl(
   url,
-  { timeoutMs = DEFAULT_IMAGE_TIMEOUT_MS, fetchImpl = fetch } = {},
+  { timeoutMs = DEFAULT_IMAGE_TIMEOUT_MS, fetchImpl = fetch, camoUrl = null, repoRoot = REPO_ROOT } = {},
 ) {
-  const attempt = async (method, withRange = false) => {
+  if (isLocalImagePath(url)) {
+    const absPath = path.resolve(repoRoot, url);
+    if (!fs.existsSync(absPath) || !fs.statSync(absPath).isFile()) {
+      return {
+        ok: false,
+        status: null,
+        contentType: null,
+        method: 'LOCAL',
+        reason: `Local image file not found: ${url}`,
+      };
+    }
+    const fd = fs.openSync(absPath, 'r');
+    try {
+      const buf = Buffer.alloc(64);
+      const bytesRead = fs.readSync(fd, buf, 0, 64, 0);
+      if (bytesRead === 0) {
+        return {
+          ok: false,
+          status: null,
+          contentType: null,
+          method: 'LOCAL',
+          reason: `Local image file is empty: ${url}`,
+        };
+      }
+      const detectedMime = detectImageMime(buf.subarray(0, bytesRead));
+      if (!detectedMime) {
+        return {
+          ok: false,
+          status: null,
+          contentType: null,
+          method: 'LOCAL',
+          reason: `Unrecognized local image bytes: ${url}`,
+        };
+      }
+      return {
+        ok: true,
+        status: 200,
+        contentType: detectedMime,
+        method: 'LOCAL',
+        reason: null,
+      };
+    } finally {
+      fs.closeSync(fd);
+    }
+  }
+
+  const attempt = async (targetUrl, { withRange = false, accept = CAMO_ACCEPT_PROFILES[0].accept } = {}) => {
     const headers = {
       'user-agent': IMAGE_USER_AGENT,
-      accept: 'image/avif,image/webp,image/apng,image/*,*/*;q=0.8',
+      accept,
     };
     if (withRange) {
       headers.range = 'bytes=0-63';
     }
-    return fetchImpl(url, {
-      method,
+    return fetchImpl(targetUrl, {
+      method: 'GET',
       redirect: 'follow',
       headers,
       signal: AbortSignal.timeout(timeoutMs),
@@ -660,84 +899,30 @@ export async function checkImageUrl(
   };
 
   try {
-    let res = await attempt('GET', true);
-    let methodUsed = 'GET';
-
+    let res = await attempt(url, { withRange: true });
     if (!res.ok && (res.status === 400 || res.status === 416)) {
       if (res.body && typeof res.body.cancel === 'function') {
         await res.body.cancel().catch(() => {});
       }
-      res = await attempt('GET', false);
+      res = await attempt(url, { withRange: false });
     }
 
-    const contentType = (res.headers?.get('content-type') || '').split(';')[0].trim().toLowerCase();
-
-    if (!res.ok) {
-      if (res.body && typeof res.body.cancel === 'function') {
-        await res.body.cancel().catch(() => {});
-      }
-      return {
-        ok: false,
-        status: res.status,
-        contentType: contentType || null,
-        method: methodUsed,
-        reason: `HTTP ${res.status}`,
-      };
+    const directResult = await verifyImageResponse(res, 'GET');
+    if (!directResult.ok) {
+      return directResult;
     }
 
-    if (contentType && !contentType.startsWith('image/')) {
-      if (res.body && typeof res.body.cancel === 'function') {
-        await res.body.cancel().catch(() => {});
-      }
-      return {
-        ok: false,
-        status: res.status,
-        contentType,
-        method: methodUsed,
-        reason: `Non-image content-type: ${contentType}`,
-      };
-    }
-
-    const leadingBytes = await readLeadingBytes(res, 64);
-    if (leadingBytes !== null) {
-      if (leadingBytes.length === 0) {
-        return {
-          ok: false,
-          status: res.status,
-          contentType: contentType || null,
-          method: methodUsed,
-          reason: 'Empty image response body',
-        };
-      }
-      const detectedMime = detectImageMime(leadingBytes);
-      if (!detectedMime) {
-        return {
-          ok: false,
-          status: res.status,
-          contentType: contentType || null,
-          method: methodUsed,
-          reason: 'Unrecognized or non-image payload bytes',
-        };
-      }
-      const normalizedHeader = normalizeImageMime(contentType);
-      if (normalizedHeader && normalizedHeader !== detectedMime) {
-        return {
-          ok: false,
-          status: res.status,
-          contentType,
-          method: methodUsed,
-          reason: `Content-Type mismatch: header ${contentType} does not match detected ${detectedMime}`,
-        };
+    if (camoUrl) {
+      for (const profile of CAMO_ACCEPT_PROFILES) {
+        const camoRes = await attempt(camoUrl, { withRange: false, accept: profile.accept });
+        const camoResult = await verifyImageResponse(camoRes, 'CAMO', 'GitHub Camo ');
+        if (!camoResult.ok) {
+          return camoResult;
+        }
       }
     }
 
-    return {
-      ok: true,
-      status: res.status,
-      contentType: contentType || null,
-      method: methodUsed,
-      reason: null,
-    };
+    return directResult;
   } catch (err) {
     const message = err instanceof Error ? err.message : String(err);
     return {
@@ -760,6 +945,9 @@ export async function checkImageUrl(
  *   timeoutMs?: number,
  *   concurrency?: number,
  *   fetchImpl?: typeof fetch,
+ *   checkCamo?: boolean,
+ *   camoApiBaseUrl?: string,
+ *   repoRoot?: string,
  * }} [options]
  */
 export async function checkImages(
@@ -771,6 +959,9 @@ export async function checkImages(
     timeoutMs = DEFAULT_IMAGE_TIMEOUT_MS,
     concurrency = DEFAULT_IMAGE_CONCURRENCY,
     fetchImpl = fetch,
+    checkCamo = false,
+    camoApiBaseUrl = 'https://api.github.com',
+    repoRoot = REPO_ROOT,
   } = {},
 ) {
   if (!Number.isInteger(timeoutMs) || timeoutMs <= 0) {
@@ -793,6 +984,21 @@ export async function checkImages(
     }
   }
 
+  let camoMap = new Map();
+  let camoWarning = null;
+  if (checkCamo) {
+    const externalUrls = targets.map(({ item }) => item.image.url);
+    const resolved = await resolveGitHubCamoUrls(externalUrls, {
+      timeoutMs,
+      fetchImpl,
+      apiBaseUrl: camoApiBaseUrl,
+    });
+    camoMap = resolved.map;
+    if (resolved.error) {
+      camoWarning = `${resolved.error} (fell back to direct image checks only)`;
+    }
+  }
+
   const results = new Array(targets.length);
   let cursor = 0;
 
@@ -800,13 +1006,20 @@ export async function checkImages(
     while (cursor < targets.length) {
       const idx = cursor++;
       const { category, item } = targets[idx];
-      const check = await checkImageUrl(item.image.url, { timeoutMs, fetchImpl });
+      const camoUrl = checkCamo ? (camoMap.get(item.image.url) ?? null) : null;
+      const check = await checkImageUrl(item.image.url, {
+        timeoutMs,
+        fetchImpl,
+        camoUrl,
+        repoRoot,
+      });
       results[idx] = {
         id: item.id,
         name: item.name,
         categoryId: category.id,
         categoryName: category.name,
         imageUrl: item.image.url,
+        camoUrl,
         manufacturerUrl: item.url,
         retailerName: item.retailer.name,
         retailerUrl: item.retailer.url,
@@ -823,6 +1036,8 @@ export async function checkImages(
     checked: results.length,
     alive: results.length - deadList.length,
     dead: deadList.length,
+    checkCamo,
+    camoWarning,
     results,
     deadList,
   };
@@ -834,7 +1049,11 @@ export async function checkImages(
  * @returns {string}
  */
 export function formatImageCheckReport(report) {
-  const lines = [`Image Check: ${report.alive}/${report.checked} alive, ${report.dead} dead`];
+  const modeSuffix = report.checkCamo && !report.camoWarning ? ' (direct + GitHub Camo)' : '';
+  const lines = [`Image Check${modeSuffix}: ${report.alive}/${report.checked} alive, ${report.dead} dead`];
+  if (report.camoWarning) {
+    lines.push(`Warning: ${report.camoWarning}`);
+  }
   if (report.deadList.length > 0) {
     lines.push('', `Dead Images (${report.deadList.length}):`);
     for (const entry of report.deadList) {
@@ -891,10 +1110,10 @@ Commands:
   stats [--stale-days=90] [--as-of=YYYY-MM-DD] [--input=wishlist.yaml] [--json]
       Print summary totals, per-category breakdown, and stale price report.
 
-  check-images [--category=id] [--id=item-id] [--include-purchased]
+  check-images [--category=id] [--id=item-id] [--include-purchased] [--no-camo]
                [--timeout=10000] [--concurrency=6] [--input=wishlist.yaml] [--json]
-      Verify image URLs return 2xx image/* responses; list dead images with
-      manufacturer page URLs for replacement lookup.
+      Verify image URLs directly and through GitHub's Camo proxy (unless --no-camo);
+      list dead images with manufacturer page URLs for replacement lookup.
 `);
 }
 
@@ -909,11 +1128,12 @@ export async function runCli(argv = process.argv.slice(2)) {
   const inputPath = flags.input ? path.resolve(flags.input) : DEFAULT_INPUT;
   const outputPath = flags.output ? path.resolve(flags.output) : DEFAULT_OUTPUT;
   const schemaPath = flags.schema ? path.resolve(flags.schema) : DEFAULT_SCHEMA;
+  const repoRoot = path.dirname(inputPath);
 
   if (command === 'validate') {
     const data = loadWishlist(inputPath);
     const schema = loadSchema(schemaPath);
-    const result = validateWishlist(data, schema);
+    const result = validateWishlist(data, schema, { repoRoot });
     if (!result.valid) {
       console.error(`Validation failed with ${result.errors.length} error(s):`);
       for (const err of result.errors) {
@@ -931,7 +1151,7 @@ export async function runCli(argv = process.argv.slice(2)) {
   if (command === 'render') {
     const data = loadWishlist(inputPath);
     const schema = loadSchema(schemaPath);
-    const validation = validateWishlist(data, schema);
+    const validation = validateWishlist(data, schema, { repoRoot });
     if (!validation.valid) {
       console.error(`Cannot render invalid wishlist (${validation.errors.length} error(s)):`);
       for (const err of validation.errors) {
@@ -982,6 +1202,7 @@ export async function runCli(argv = process.argv.slice(2)) {
     const categoryIds = parseCsvFlag(flags.category);
     const itemIds = parseCsvFlag(flags.id);
     const includePurchased = Boolean(flags['include-purchased']);
+    const checkCamo = !Boolean(flags['no-camo']);
     const timeoutMs =
       flags.timeout !== undefined ? Number(flags.timeout) : DEFAULT_IMAGE_TIMEOUT_MS;
     const concurrency =
@@ -993,6 +1214,8 @@ export async function runCli(argv = process.argv.slice(2)) {
       includePurchased,
       timeoutMs,
       concurrency,
+      checkCamo,
+      repoRoot,
     });
 
     if (flags.json) {

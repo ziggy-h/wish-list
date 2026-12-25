@@ -11,10 +11,10 @@ Use this skill when checking or refreshing item prices, retrieval dates, and pro
 
 1. **Identify stale items and dead images**:
    - Run `npm run stats` (or `npm run stats -- --stale-days=90`) to see how many items are stale per category.
-   - Test target items for dead images (non-2xx HTTP status, network/DNS errors, or soft-404 non-image responses):
+   - Test target items for dead or Camo-blocked images (direct origin + GitHub `camo.githubusercontent.com` proxy, catching non-2xx status, network/DNS errors, soft-404 non-image responses, MIME/magic-byte mismatches, and `GitHub Camo HTTP 502` errors from upstream CDN `429` rate-limiting such as Shopify CDN):
 
      ```bash
-     npm run check:images                           # all active items
+     npm run check:images                           # all active items (direct + GitHub Camo)
      npm run check:images -- --category=<cat-id>    # scoped to one category
      npm run check:images -- --id=<item-id>         # scoped to one item
      ```
@@ -25,9 +25,10 @@ Use this skill when checking or refreshing item prices, retrieval dates, and pro
    - For each target item, check the current `retailer.url` (and `url` if different) and optionally search for a lower price from reputable retailers.
    - If a retailer page is gated by a CAPTCHA or anti-bot challenge, do not bypass it — note the item as skipped/manual-check-needed in your summary.
    - Watch for discontinued or out-of-stock products, broken links, or mismatched product URLs, and flag them clearly for the user rather than silently deleting items.
-   - **Dead image recovery**: For every item reported dead by `npm run check:images`:
-     1. Visit the **manufacturer's official product page** (`item.url` from the report, or search for the official manufacturer page if `item.url` points to a retailer or mismatched URL) and find a working, clean, mobile-friendly product image URL (roughly 300–600px wide when available; no `&amp;` HTML entities or trailing `srcset` descriptors).
-     2. Never bypass CAPTCHAs or anti-bot walls — if the manufacturer page is blocked or no longer lists the product, fall back to a working image from `retailer.url` or another reputable retailer, or flag the item for manual image verification.
+   - **Dead or Camo-blocked image recovery**: For every item reported dead by `npm run check:images`:
+     1. Visit the **manufacturer's official product page** (`item.url` from the report, or search for the official manufacturer page if `item.url` points to a retailer or mismatched URL) and find a working, clean, mobile-friendly product image URL (roughly 300–600px wide when available; no `&amp;` HTML entities or trailing `srcset` descriptors) that passes GitHub Camo.
+     2. Never bypass CAPTCHAs or anti-bot walls — if the manufacturer page is blocked, no longer lists the product, or uses a Camo-rate-limited CDN (e.g. Shopify returning `429` to Camo), fall back to a working non-rate-limited image from `retailer.url` or another reputable retailer.
+     3. If no reliable external CDN image exists (e.g. a Shopify-only brand), save a lightweight mobile thumbnail (~300–600px wide) under `images/<item-id>.jpg` and set `image.url: images/<item-id>.jpg` so GitHub serves it directly without Camo.
    - If a live `image.url` is unnecessarily huge (e.g., 3000px+ multi-megabyte originals) and a clean 300–600px CDN variant is available, prefer updating to the lighter mobile-friendly URL.
 
 3. **Update `wishlist.yaml` and re-verify images**:

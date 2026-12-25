@@ -27,6 +27,9 @@ Use this skill when crossing off a full item or specific color/variant in `ziggy
    - **Full item purchase:**
      - By default, set `purchased: true` and `purchased_date: "<YYYY-MM-DD>"` on the item in `wishlist.yaml`. This removes it from the rendered `README.md` while preserving purchase history in `wishlist.yaml`.
      - If the user explicitly asks to delete/remove the item permanently, remove the entry from `wishlist.yaml` instead.
+   - **Empty category rule (applies to all categories):**
+     - If marking items purchased leaves a category with no remaining active (unpurchased) items, `npm run render` automatically removes the empty category from `README.md` (both its heading/section and the top `Jump to:` navigation bar). Verify the empty category is absent from `README.md`.
+     - If deleting/removing items permanently leaves a category with zero items (`items: []`), remove the entire empty category block from `wishlist.yaml` as well (enforced by `schemas/wishlist.schema.json`).
    - **Reduced quantity (e.g. bought 1 of 2):**
      - Decrement `quantity` (remove the `quantity` field if it becomes `1` and no longer needs explicit display, or keep as requested).
 
@@ -37,4 +40,4 @@ Use this skill when crossing off a full item or specific color/variant in `ziggy
      npm run render && npm run check && npm test
      ```
 
-   - Summarize what was crossed off or hidden from `README.md`, and open a PR on a feature branch (or ask if they'd like a PR opened).
+   - Summarize what was crossed off or hidden from `README.md` (including any categories removed because they have no remaining active items), and open a PR on a feature branch (or ask if they'd like a PR opened).

@@ -2,7 +2,7 @@
 
 <!-- Generated from wishlist.yaml via "npm run render". Do not edit manually. -->
 
-**Jump to:** [Kayak (15)](#kayak) · [Fishing tackle (34)](#fishing-tackle) · [Grilling (3)](#grilling) · [Guitar (5)](#guitar) · [Decorations (2)](#decorations) · [Electronics (1)](#electronics)
+**Jump to:** [Kayak (15)](#kayak) · [Fishing tackle (34)](#fishing-tackle) · [Grilling (3)](#grilling) · [Guitar (5)](#guitar)
 
 ---
 
@@ -274,7 +274,7 @@
 
 #### 1. [Aero-Float AF-8 Series](https://hawkenfishing.com/products/copy-of-aero-float-af-1-series)
 
-<img src="https://hawkenfishing.com/cdn/shop/products/AF8.jpg?v=1593468707&amp;width=900" alt="Hawken Float" width="180" />
+<img src="https://cdn11.bigcommerce.com/s-s2ydjd5yv9/images/stencil/500w/products/14981/46439/Aero-Float2__07520.1703165574.jpg?compression=lossy" alt="Hawken Float" width="180" />
 
 **$4.99** · [Buy at FishUSA.com](https://www.fishusa.com/Hawken-Aero-Float-AF-8-Series-Float/) · _Checked 2026-11-27_
 
@@ -299,7 +299,7 @@
 
 #### 4. [Mule Jig (1/80oz)](https://www.mulefishing.com/collections/mule-fishing/products/mule-jig-1-80oz)
 
-<img src="https://www.mulefishing.com/cdn/shop/products/180group_1024x1024@2x.png?v=1636452662" alt="Mule Jig" width="180" />
+<img src="images/mule-jig-1-80oz.jpg" alt="Mule Jig" width="180" />
 
 **$4.49** · [Buy at MuleFishing.com](https://www.mulefishing.com/collections/mule-fishing/products/mule-jig-1-80oz) · _Checked 2026-11-27_
 
@@ -340,7 +340,7 @@
 
 #### 9. [Micro TRD](https://zmanfishing.com/products/micro-trd)
 
-<img src="https://cdn.shopify.com/s/files/1/0666/9582/3662/products/MTRD-238PK8_540x.jpg?v=1679330319" alt="Micro TRD" width="180" />
+<img src="https://cdn11.bigcommerce.com/s-s2ydjd5yv9/images/stencil/500w/products/10856/28627/media__91001.1771606567.jpg?compression=lossy" alt="Micro TRD" width="180" />
 
 **$3.99** · [Buy at DiscountTackle.com](https://discounttackle.com/products/z-man-micro-trd-micro-finesse-bait) · _Checked 2026-11-27_
 
@@ -365,7 +365,7 @@
 
 #### 12. [Dangly Tail](https://ifishtackle.com/products/dangly-tail?variant=45186402615478)
 
-<img src="https://cdn.shopify.com/s/files/1/0524/0363/4358/files/dangly_tail_white_pearl_5.png?v=1781455019&amp;width=500" alt="Dangly Tail White Pearl" width="180" />
+<img src="images/ifish-dangly-tail.jpg" alt="Dangly Tail White Pearl" width="180" />
 
 **$3.50** · [Buy at iFishTackle.com](https://ifishtackle.com/products/dangly-tail?variant=45186402615478) · _Checked 2026-11-30_
 
@@ -418,7 +418,7 @@
 
 #### 18. [Roro Swimbait Micro Finesse 1.6″](https://rorolure.com/products/roro-swimbait-micro-finesse-1-6)
 
-<img src="https://rorolure.com/cdn/shop/products/softBait05_590x.png?v=1642036746" alt="Swimbait" width="180" />
+<img src="images/roro-swimbait-micro-finesse-1-6.jpg" alt="Swimbait" width="180" />
 
 **$2.99** · [Buy at RoroLure.com](https://rorolure.com/products/roro-swimbait-micro-finesse-1-6) · _Checked 2026-11-27_
 
@@ -516,49 +516,5 @@
 **$799.20** · [Buy at Sweetwater.com](https://www.sweetwater.com/store/detail/SEMC594BGS--prs-se-mccarty-594-electric-guitar-black-gold-burst) · _Checked 2026-11-23_
 
 - **Color:** Black Gold Burst
-
-[↑ Back to top](#2026-x-mas-wishlist)
-
----
-
-## Decorations
-
-### $50+
-
-#### 1. [Ancient Carp Print](https://www.originalmagicart.store/products/ancient-carp-print?variant=28036597678167)
-
-<img src="https://www.originalmagicart.store/cdn/shop/products/Burdett-Ancient_Carp_5000x.jpg?v=1603894648" alt="Carp Print" width="180" />
-
-**$80.00** · [Buy at OMA Store](https://www.originalmagicart.store/products/ancient-carp-print?variant=28036597678167) · _Checked 2026-11-23_
-
-- **Size:** Premium 18 inches by 24 inches
-
----
-
-### $10+
-
-#### 1. [Badfish Poster](https://www.originalmagicart.store/products/ancient-carp-print?variant=28036597678167)
-
-<img src="https://i5.walmartimages.com/seo/Sublime-Music-Poster-Everything-Under-The-Sun-Album-Cover-Sun-Fish-Size-24-x-36_4500aa89-86f7-49f7-91ff-74e718b33786.35d5d4fe4ce3873d7d56975825448132.jpeg?odnHeight=573&amp;odnWidth=573&amp;odnBg=FFFFFF" alt="Badfish Print" width="180" />
-
-**$15.99** · [Buy at Walmart.com](https://www.walmart.com/ip/Sublime-Music-Poster-Everything-Under-The-Sun-Album-Cover-Sun-Fish-Size-24-x-36/16664905999?wmlspartner=wlpa&selectedSellerId=7804&wmlspartner=wlpa&cn=FY25-ENTP-PMAX_cnv_dps_dsn_dis_ad_entp_e_n&gclsrc=aw.ds&adid=2222222229716664905999_7804_6736816237_21407473164&wl0=&wl1=g&wl2=c&wl3=&wl4=&wl5=9019031&wl6=&wl7=&wl8=&wl9=pla&wl10=115068638&wl11=online&wl12=16664905999_7804&veh=sem&gad_source=1&gad_campaignid=21690411341&gbraid=0AAAAADmfBIq2WWpyBBdtAp3mnaTtI987w&gclid=EAIaIQobChMI_IPHzrSfmAMV1jhECB3hHjQxEAQYAyABEgJUo_D_BwE) · _Checked 2026-11-23_
-
-- **Size:** Premium 24 inches by 36 inches
-
-[↑ Back to top](#2026-x-mas-wishlist)
-
----
-
-## Electronics
-
-### $50+
-
-#### 1. [DJI Mic Mini (2 TX + 1 RX + Charging Case)](https://www.dji.com/mic-mini)
-
-<img src="https://m.media-amazon.com/images/I/41DQ6v6fKFL._AC_.jpg" alt="DJI Mic Mini (2 TX + 1 RX + Charging Case)" width="180" />
-
-**$99.00** · [Buy at Amazon.com](https://www.amazon.com/dp/B0DDL8WGH5) · _Checked 2026-12-03_
-
-- **Option:** 2 TX + 1 RX + Charging Case
 
 [↑ Back to top](#2026-x-mas-wishlist)
