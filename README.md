@@ -2,7 +2,7 @@
 
 <!-- Generated from wishlist.yaml via "npm run render". Do not edit manually. -->
 
-**Jump to:** [Kayak (15)](#kayak) · [Fishing tackle (35)](#fishing-tackle) · [Grilling (3)](#grilling) · [Guitar (5)](#guitar) · [Decorations (2)](#decorations) · [Electronics (1)](#electronics)
+**Jump to:** [Kayak (15)](#kayak) · [Fishing tackle (34)](#fishing-tackle) · [Grilling (3)](#grilling) · [Guitar (5)](#guitar) · [Decorations (2)](#decorations) · [Electronics (1)](#electronics)
 
 ---
 
@@ -280,15 +280,7 @@
 
 - **Size:** 1/32 oz.
 
-#### 2. [Thill Wobble Bobber](https://www.fishusa.com/Thill-Wobble-Bobbers/)
-
-<img src="https://cdn11.bigcommerce.com/s-s2ydjd5yv9/images/stencil/original/products/1811/17730/media__03729.1660243203.jpg?c=1" alt="Thill Bobber" width="180" />
-
-**$4.99** · [Buy at FishUSA.com](https://www.fishusa.com/Thill-Wobble-Bobbers/) · _Checked 2026-11-27_
-
-- **Size:** 1/16 oz.
-
-#### 3. [Flashback Mini](https://zmanfishing.com/products/flashback-r-mini)
+#### 2. [Flashback Mini](https://zmanfishing.com/products/flashback-r-mini)
 
 <img src="https://zmanfishing.com/cdn/shop/files/CB-FBMINI18-06_6e66c61e-9fc5-42ab-8a9b-3ae8def81bf8_3200x.jpg?v=1734518603" alt="Chatterbait" width="180" />
 
@@ -297,7 +289,7 @@
 - **Colors:** Chartreuse rainbow, gold black, and silver natural
 - **Size:** 1/16 oz.
 
-#### 4. [Mule Jig (1/32oz)](https://www.mulefishing.com/collections/mule-fishing/products/mule-jig-1-32oz)
+#### 3. [Mule Jig (1/32oz)](https://www.mulefishing.com/collections/mule-fishing/products/mule-jig-1-32oz)
 
 <img src="https://www.mulefishing.com/cdn/shop/products/1304_540x.jpg?v=1637104830" alt="Mule Jig" width="180" />
 
@@ -305,7 +297,7 @@
 
 - **Colors:** Chartreuse, white, fire red, pink, and green pumpkin
 
-#### 5. [Mule Jig (1/80oz)](https://www.mulefishing.com/collections/mule-fishing/products/mule-jig-1-80oz)
+#### 4. [Mule Jig (1/80oz)](https://www.mulefishing.com/collections/mule-fishing/products/mule-jig-1-80oz)
 
 <img src="https://www.mulefishing.com/cdn/shop/products/180group_1024x1024@2x.png?v=1636452662" alt="Mule Jig" width="180" />
 
@@ -313,7 +305,7 @@
 
 - **Colors:** Chartreuse, white, fire red, pink, and green pumpkin
 
-#### 6. [BG-1 micro jig head - 1.5 g](https://ifishtackle.com/products/bg-1-micro-jig-head-1-5-g)
+#### 5. [BG-1 micro jig head - 1.5 g](https://ifishtackle.com/products/bg-1-micro-jig-head-1-5-g)
 
 <img src="https://cdn.shopify.com/s/files/1/0524/0363/4358/files/n_1.5_10.png?v=1755698647&amp;width=500" alt="BG-1 Micro Jig Head 1.5 g" width="180" />
 
@@ -322,7 +314,7 @@
 - **Colors:** Black and Silver
 - **Weight:** 1.5 g
 
-#### 7. [Shad FryZ](https://zmanfishing.com/products/shad-fryz)
+#### 6. [Shad FryZ](https://zmanfishing.com/products/shad-fryz)
 
 <img src="https://zmanfishing.com/cdn/shop/products/MSH-353PK8_3200x.jpg?v=1734521795" alt="Shad" width="180" />
 
@@ -330,7 +322,7 @@
 
 - **Colors:** Blue glimmer sparkle, ~~bumblebee~~, firetreuse, ~~smelt~~, and pearl
 
-#### 8. [Micro WormZ](https://zmanfishing.com/products/microwormz)
+#### 7. [Micro WormZ](https://zmanfishing.com/products/microwormz)
 
 <img src="https://zmanfishing.com/cdn/shop/files/MMW-238PK8_3200x.jpg?v=1734521943" alt="Worm" width="180" />
 
@@ -338,7 +330,7 @@
 
 - **Colors:** ~~Coppertreuse~~, ~~green pumpkin~~, and hot chartreuse
 
-#### 9. [Slab Slanger](https://store.mrcrappie.com/collections/mr-crappie-by-strike-king-lures/products/mr-crappie-slab-slanger)
+#### 8. [Slab Slanger](https://store.mrcrappie.com/collections/mr-crappie-by-strike-king-lures/products/mr-crappie-slab-slanger)
 
 <img src="https://mrcrappie.com/cdn/shop/products/MRCSS-48.jpg?v=1519842248&amp;width=750" alt="Slab Slanger" width="180" />
 
@@ -346,7 +338,7 @@
 
 - **Colors:** Pumpkinseed/chartreuse and Glimmer Blue
 
-#### 10. [Micro TRD](https://zmanfishing.com/products/micro-trd)
+#### 9. [Micro TRD](https://zmanfishing.com/products/micro-trd)
 
 <img src="https://cdn.shopify.com/s/files/1/0666/9582/3662/products/MTRD-238PK8_540x.jpg?v=1679330319" alt="Micro TRD" width="180" />
 
@@ -354,7 +346,7 @@
 
 - **Colors:** The Deal, fire craw, and pb&j
 
-#### 11. [Bernie](https://www.rapala.com/us_en/bernie)
+#### 10. [Bernie](https://www.rapala.com/us_en/bernie)
 
 <img src="https://www.rapala.com/img/324/489/resize/catalog/product/a/5/a5c7c205bf69b8_vkgq48d0c17rv6eev2umf5m47f_00f24967.png" alt="Bernie" width="180" />
 
@@ -362,7 +354,7 @@
 
 - **Colors:** Black magic and white no. 1
 
-#### 12. [Trout Runner Road Runner](https://ttiblakemore.com/product/road-runner/road-runner-lures-rigged/trout-runner-road-runner/)
+#### 11. [Trout Runner Road Runner](https://ttiblakemore.com/product/road-runner/road-runner-lures-rigged/trout-runner-road-runner/)
 
 <img src="https://ttiblakemore.com/wp-content/uploads/2020/09/Trout-Runner-195-Cajun-Cricket-WEB-SCALED.png" alt="Road runner" width="180" />
 
@@ -371,7 +363,7 @@
 - **Colors:** ~~Glacier~~, ice out, pink/white, and white
 - **Size:** 1/32 oz.
 
-#### 13. [Dangly Tail](https://ifishtackle.com/products/dangly-tail?variant=45186402615478)
+#### 12. [Dangly Tail](https://ifishtackle.com/products/dangly-tail?variant=45186402615478)
 
 <img src="https://cdn.shopify.com/s/files/1/0524/0363/4358/files/dangly_tail_white_pearl_5.png?v=1781455019&amp;width=500" alt="Dangly Tail White Pearl" width="180" />
 
@@ -379,7 +371,7 @@
 
 - **Colors:** White Pearl, Salty Minnow, and Alabama Gold
 
-#### 14. [Tungsten Bugger 2-Pack](https://widowmakerlures.com/products/tungsten-bugger-2-pack.html)
+#### 13. [Tungsten Bugger 2-Pack](https://widowmakerlures.com/products/tungsten-bugger-2-pack.html)
 
 <img src="https://cdn11.bigcommerce.com/s-pcnmu107/images/stencil/500x500/products/216/1290/All_12__44001.1774459147.jpg?c=2" alt="Tungsten Bugger 12 Colors" width="180" />
 
@@ -389,7 +381,7 @@
 - **Size:** 1/32 oz.
 - **Notes:** Also available as the "Bugger Bundle" (2-pack of all 12 colors, $37.99 for 1/32 oz.).
 
-#### 15. [BrushPile Jigs Brush Bandit](https://www.brushpilejig.com/brush-bandit)
+#### 14. [BrushPile Jigs Brush Bandit](https://www.brushpilejig.com/brush-bandit)
 
 <img src="https://static.wixstatic.com/media/8d3322_6a5bd962e5a147a482783949940951cc~mv2.jpg/v1/fill/w_296,h_222,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/8d3322_6a5bd962e5a147a482783949940951cc~mv2.jpg" alt="Brush Bandit" width="180" />
 
@@ -397,7 +389,7 @@
 
 - **Colors:** ~~Glow blue~~, ~~glow chartreuse~~, ~~glow pink~~, and orange sunrise
 
-#### 16. [Crawdad Orange Tungsten Pine Squirrel Leech Jig](https://www.etsy.com/listing/1853512855/pine-squirrel-leech-size-10-crawdad)
+#### 15. [Crawdad Orange Tungsten Pine Squirrel Leech Jig](https://www.etsy.com/listing/1853512855/pine-squirrel-leech-size-10-crawdad)
 
 <img src="https://i.etsystatic.com/49399853/r/il/ac00ba/6543450288/il_1588xN.6543450288_8h2f.jpg" alt="Crawdad Leech Jig" width="180" />
 
@@ -406,7 +398,7 @@
 - **Size:** 10
 - **Quantity:** 3
 
-#### 17. [Olive Tungsten Pine Squirrel Leech Jig](https://www.etsy.com/listing/1839322144/pine-squirrel-leech-size-10-olive)
+#### 16. [Olive Tungsten Pine Squirrel Leech Jig](https://www.etsy.com/listing/1839322144/pine-squirrel-leech-size-10-olive)
 
 <img src="https://i.etsystatic.com/49399853/r/il/60f878/6543487454/il_1588xN.6543487454_ksb6.jpg" alt="Olive Leech Jig" width="180" />
 
@@ -415,7 +407,7 @@
 - **Size:** 10
 - **Quantity:** 3
 
-#### 18. [Olive Tungsten Pine Squirrel Rubber Leg Leech](https://www.etsy.com/listing/1839932946/pine-squirrel-rubber-leg-leech-size-10)
+#### 17. [Olive Tungsten Pine Squirrel Rubber Leg Leech](https://www.etsy.com/listing/1839932946/pine-squirrel-rubber-leg-leech-size-10)
 
 <img src="https://i.etsystatic.com/49399853/r/il/a8d5e7/6594353529/il_1588xN.6594353529_4ueg.jpg" alt="Olive Pine Squirrel Rubber Leg Leech" width="180" />
 
@@ -424,7 +416,7 @@
 - **Size:** 10
 - **Quantity:** 3
 
-#### 19. [Roro Swimbait Micro Finesse 1.6″](https://rorolure.com/products/roro-swimbait-micro-finesse-1-6)
+#### 18. [Roro Swimbait Micro Finesse 1.6″](https://rorolure.com/products/roro-swimbait-micro-finesse-1-6)
 
 <img src="https://rorolure.com/cdn/shop/products/softBait05_590x.png?v=1642036746" alt="Swimbait" width="180" />
 
@@ -432,7 +424,7 @@
 
 - **Colors:** A, c, k, g, p, and q
 
-#### 20. [Tungsten Dropper](https://widowmakerlures.com/products/tungsten-dropper.html)
+#### 19. [Tungsten Dropper](https://widowmakerlures.com/products/tungsten-dropper.html)
 
 <img src="https://cdn11.bigcommerce.com/s-pcnmu107/images/stencil/160w/products/97/396/Dropper_Colors__30046.1660651623.jpg?c=2" alt="Dropper" width="180" />
 
