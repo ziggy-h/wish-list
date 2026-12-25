@@ -497,6 +497,8 @@ categories:
           name: FishUSA.com
           url: https://www.fishusa.com/Thill-Wobble-Bobbers/
         size: 1/16 oz.
+        purchased: true
+        purchased_date: "2026-12-25"
       - id: zman-flashback-mini
         name: Flashback Mini
         url: https://zmanfishing.com/products/flashback-r-mini
