@@ -271,6 +271,8 @@ categories:
           url: https://www.amazon.com/dp/B096QZTNVC
         colors:
           - Chartreuse
+        purchased: true
+        purchased_date: 2026-12-25
       - id: mukai-b-chatter-fluorescent-orange
         name: Mukai B-Chatter Fluorescent Orange
         url: https://www.amazon.com/dp/B09BWT5HW1
@@ -284,6 +286,8 @@ categories:
           url: https://www.amazon.com/dp/B09BWT5HW1
         colors:
           - Fluorescent Orange
+        purchased: true
+        purchased_date: 2026-12-25
       - id: rapala-x-rap-xr04
         name: X-Rap XR04
         url: https://www.rapala.com/us_en/x-rap?childSku=us-XR04YP
@@ -364,7 +368,7 @@ categories:
         colors:
           - Mudbug (#955)
         purchased: true
-        purchased_date: "2026-11-29"
+        purchased_date: 2026-11-29
       - id: nikko-caddisfly-1-5
         name: Caddisfly 1.5
         url: https://nikko-fishing.myshopify.com/products/caddisfly-1-5-mudbug-943
@@ -379,7 +383,7 @@ categories:
         colors:
           - Mudbug (#943)
         purchased: true
-        purchased_date: "2026-11-29"
+        purchased_date: 2026-11-29
       - id: northland-rigged-tungsten-pin-fry
         name: Northland Rigged Tungsten Pin Fry
         url: https://shop.northlandtackle.com/panfish-tungsten/rigged-tungsten-pin-fry/
@@ -393,7 +397,8 @@ categories:
           url: https://www.fishusa.com/Northland-Rigged-Tungsten-Pin-Fry/
         colors:
           - Fruit fly
-          - glo white
+          - name: glo white
+            purchased: true
           - gold
           - woodtick
         weight: 1/28 oz.
@@ -630,6 +635,8 @@ categories:
         colors:
           - Panfish whiskey sour
           - radioactive pickle
+        purchased: true
+        purchased_date: 2026-12-25
       - id: trout-runner-road-runner
         name: Trout Runner Road Runner
         url: https://ttiblakemore.com/product/road-runner/road-runner-lures-rigged/trout-runner-road-runner/
@@ -642,7 +649,8 @@ categories:
           name: FishUSA.com
           url: https://www.fishusa.com/Road-Runner-Trout-Runner-w-Itty-Bit-SwimR/
         colors:
-          - Glacier
+          - name: Glacier
+            purchased: true
           - ice out
           - pink/white
           - white
@@ -659,9 +667,12 @@ categories:
           name: FishUSA.com
           url: https://www.fishusa.com/BrushPile-Jigs-Bandit-Soft-Bait/
         colors:
-          - Glow blue
-          - glow chartreuse
-          - glow pink
+          - name: Glow blue
+            purchased: true
+          - name: glow chartreuse
+            purchased: true
+          - name: glow pink
+            purchased: true
           - orange sunrise
       - id: crawdad-orange-pine-squirrel-leech-jig
         name: Crawdad Orange Tungsten Pine Squirrel Leech Jig
@@ -916,7 +927,7 @@ categories:
           url: https://www.bulletpointmountingsolutions.com/products/rubigrid-v2-2019-ram-truck-1500-2500-3500-4500-5500-trx-dash-mount?variant=41335573741683
         option: Base Only with 1 AMPS Ball
         purchased: true
-        purchased_date: "2026-11-28"
+        purchased_date: 2026-11-28
   - id: decorations
     name: Decorations
     items:
