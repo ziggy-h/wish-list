@@ -19,10 +19,12 @@ import {
   formatImageCheckReport,
   formatPrice,
   formatStats,
+  isLocalImagePath,
   isValidIsoDate,
   loadSchema,
   loadWishlist,
   renderMarkdown,
+  resolveGitHubCamoUrls,
   runCli,
   slugifyHeading,
   validateWishlist,
@@ -91,7 +93,7 @@ describe('repository wishlist.yaml integrity', () => {
   it('validates against schemas/wishlist.schema.json and semantic rules', () => {
     const data = loadWishlist(DEFAULT_INPUT);
     const schema = loadSchema();
-    const result = validateWishlist(data, schema);
+    const result = validateWishlist(data, schema, { repoRoot: path.dirname(DEFAULT_INPUT) });
     assert.deepEqual(result.errors, []);
     assert.equal(result.valid, true);
   });
@@ -239,6 +241,38 @@ describe('validateWishlist', () => {
     data.categories[0].items[0].unexpected_field = 'nope';
     const result = validateWishlist(data, schema);
     assert.equal(result.valid, false);
+  });
+
+  it('rejects empty categories with no items', () => {
+    const data = makeFixture();
+    data.categories.push({ id: 'empty-cat', name: 'Empty', items: [] });
+    const result = validateWishlist(data, schema);
+    assert.equal(result.valid, false);
+    assert.match(result.errors.join('\n'), /fewer than 1 items|no items/i);
+  });
+
+  it('accepts valid local images/ paths and rejects missing or traversal paths', () => {
+    assert.equal(isLocalImagePath('images/sample-item.jpg'), true);
+    assert.equal(isLocalImagePath('images/../README.md'), false);
+    assert.equal(isLocalImagePath('https://example.com/a.jpg'), false);
+
+    const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'wishlist-img-validate-'));
+    try {
+      fs.mkdirSync(path.join(tmpDir, 'images'));
+      fs.writeFileSync(path.join(tmpDir, 'images', 'ok.jpg'), JPEG_BYTES);
+
+      const okData = makeFixture();
+      okData.categories[0].items[0].image.url = 'images/ok.jpg';
+      assert.equal(validateWishlist(okData, schema, { repoRoot: tmpDir }).valid, true);
+
+      const missingData = makeFixture();
+      missingData.categories[0].items[0].image.url = 'images/missing.jpg';
+      const missingResult = validateWishlist(missingData, schema, { repoRoot: tmpDir });
+      assert.equal(missingResult.valid, false);
+      assert.match(missingResult.errors.join('\n'), /does not exist/);
+    } finally {
+      fs.rmSync(tmpDir, { recursive: true, force: true });
+    }
   });
 });
 
@@ -425,6 +459,71 @@ describe('checkImageUrl and checkImages', () => {
     const scoped = await checkImages(data, { itemIds: ['expensive-item'], fetchImpl: mockFetch });
     assert.equal(scoped.checked, 1);
     assert.equal(scoped.dead, 0);
+  });
+
+  it('resolves GitHub Camo URLs and catches Camo HTTP 502 (upstream 429) even when direct origin returns 200', async () => {
+    const data = makeFixture();
+    const cheapCamo = 'https://camo.githubusercontent.com/aaa/cheap';
+    const expCamo = 'https://camo.githubusercontent.com/bbb/expensive';
+
+    const mockFetch = async (url, init) => {
+      if (url.endsWith('/markdown')) {
+        return new Response(
+          `<p><img src="${cheapCamo}" data-canonical-src="https://example.com/cheap.jpg" />` +
+            `<img src="${expCamo}" data-canonical-src="https://example.com/expensive.jpg" /></p>`,
+          { status: 200, headers: { 'content-type': 'text/html' } },
+        );
+      }
+      if (url === cheapCamo && init.headers?.accept?.includes('image/jpeg')) {
+        return new Response('Invalid upstream response (429)', {
+          status: 502,
+          headers: { 'content-type': 'text/plain; charset=utf-8' },
+        });
+      }
+      return new Response(JPEG_BYTES, { status: 200, headers: { 'content-type': 'image/jpeg' } });
+    };
+
+    const resolved = await resolveGitHubCamoUrls(
+      ['https://example.com/cheap.jpg', 'https://example.com/expensive.jpg'],
+      { fetchImpl: mockFetch },
+    );
+    assert.equal(resolved.error, null);
+    assert.equal(resolved.map.get('https://example.com/cheap.jpg'), cheapCamo);
+    assert.equal(resolved.map.get('https://example.com/expensive.jpg'), expCamo);
+
+    const report = await checkImages(data, { fetchImpl: mockFetch, checkCamo: true });
+    assert.equal(report.checked, 2);
+    assert.equal(report.alive, 1);
+    assert.equal(report.dead, 1);
+    assert.equal(report.deadList[0].id, 'cheap-item');
+    assert.match(report.deadList[0].reason, /GitHub Camo HTTP 502 \(Invalid upstream response \(429\)\)/);
+
+    const formatted = formatImageCheckReport(report);
+    assert.match(formatted, /Image Check \(direct \+ GitHub Camo\): 1\/2 alive, 1 dead/);
+  });
+
+  it('verifies local images/ files on disk without hitting the network', async () => {
+    const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'wishlist-local-img-'));
+    try {
+      fs.mkdirSync(path.join(tmpDir, 'images'));
+      fs.writeFileSync(path.join(tmpDir, 'images', 'good.jpg'), JPEG_BYTES);
+      fs.writeFileSync(path.join(tmpDir, 'images', 'bad.jpg'), 'not an image');
+
+      const good = await checkImageUrl('images/good.jpg', { repoRoot: tmpDir });
+      assert.equal(good.ok, true);
+      assert.equal(good.method, 'LOCAL');
+      assert.equal(good.contentType, 'image/jpeg');
+
+      const bad = await checkImageUrl('images/bad.jpg', { repoRoot: tmpDir });
+      assert.equal(bad.ok, false);
+      assert.match(bad.reason, /Unrecognized local image bytes/);
+
+      const missing = await checkImageUrl('images/nope.jpg', { repoRoot: tmpDir });
+      assert.equal(missing.ok, false);
+      assert.match(missing.reason, /not found/);
+    } finally {
+      fs.rmSync(tmpDir, { recursive: true, force: true });
+    }
   });
 });
 

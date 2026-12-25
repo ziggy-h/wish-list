@@ -26,18 +26,19 @@ Use this skill when adding one or more new items to `ziggy-h/wish-list`.
    - Create a concise, lowercase kebab-case `id` that is globally unique across `wishlist.yaml`.
    - Set `retrieved` to today's date in ISO `YYYY-MM-DD` format.
 
-4. **Update `wishlist.yaml` and test for dead images**:
+4. **Update `wishlist.yaml` and test for dead or Camo-blocked images**:
    - Append the new item to the chosen category in `wishlist.yaml` (order in YAML does not affect `README.md`; rendering automatically assigns the price tier and sorts descending by price).
-   - Verify the new item's `image.url` is live and serves an `image/*` response:
+   - Verify the new item's `image.url` is live directly **and** through GitHub's `camo.githubusercontent.com` proxy:
 
      ```bash
      npm run check:images -- --id=<item-id>
      ```
 
-   - If the image URL is dead (non-2xx HTTP status, network/DNS error, or soft-404 returning non-image content such as `text/html`):
-     1. Check the **manufacturer's official product page** (`item.url`, or search for the official manufacturer page if `item.url` points to a retailer) to find a working, clean, mobile-friendly product image URL (300–600px wide when available).
-     2. Never bypass CAPTCHAs or anti-bot walls — if the manufacturer page is blocked or has no usable image, fall back to a working image from `retailer.url` or another reputable retailer, or ask the user.
-     3. Update `image.url` in `wishlist.yaml` and re-run `npm run check:images -- --id=<item-id>` to confirm the replacement image is live.
+   - If the image URL is dead or fails via GitHub Camo (non-2xx HTTP status, network/DNS error, soft-404 `text/html`, MIME/magic-byte mismatch, or `GitHub Camo HTTP 502` from upstream CDN `429` rate-limiting such as Shopify CDN):
+     1. Check the **manufacturer's official product page** (`item.url`, or search for the official manufacturer page if `item.url` points to a retailer) to find a working, clean, mobile-friendly product image URL (300–600px wide when available) that passes GitHub Camo.
+     2. Never bypass CAPTCHAs or anti-bot walls — if the manufacturer page is blocked, has no usable image, or uses a Camo-rate-limited CDN (e.g. Shopify), fall back to a working image from `retailer.url` or another reputable non-Shopify retailer (e.g. BigCommerce/Amazon CDN).
+     3. If the product is only available on a Camo-rate-limited CDN (such as a Shopify-only store), download a lightweight mobile thumbnail (~300–600px wide) to `images/<item-id>.jpg` and set `image.url: images/<item-id>.jpg` so GitHub renders it directly without Camo.
+     4. Update `image.url` in `wishlist.yaml` and re-run `npm run check:images -- --id=<item-id>` to confirm the replacement image passes.
 
 5. **Render mobile-optimized `README.md` and verify**:
    - Run:

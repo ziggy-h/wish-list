@@ -17,10 +17,13 @@ Instructions for AI coding agents maintaining `ziggy-h/wish-list`.
 - **Price tiers**: Top-level `price_tiers` must be strictly descending by `min`, with unique `label` values and a final tier with `min: 0`. Rendering automatically assigns each active item to the highest matching tier and sorts descending by `price` (preserving YAML order on ties).
 - **Dates**: ISO 8601 `YYYY-MM-DD` for `retrieved` and optional `purchased_date`.
 - **Colors**: `colors` is a list where each entry is either a plain string (`"Pink clown"`) or an object (`{ name: "yellow perch", purchased: true }`) rendered with Markdown strikethrough (`~~yellow perch~~`).
-- **Purchased items**: Set `purchased: true` (and optionally `purchased_date: "YYYY-MM-DD"`) to hide an item from `README.md` while keeping purchase history in `wishlist.yaml`. Empty tiers and categories are omitted automatically.
+- **Purchased items & empty categories**: Set `purchased: true` (and optionally `purchased_date: "YYYY-MM-DD"`) to hide an item from `README.md` while keeping purchase history in `wishlist.yaml`. **Empty-category rule (applies to all categories and wishlist maintenance):** any category with no remaining active (unpurchased) items is automatically removed from `README.md` (both its heading/section and the top `Jump to:` bar), and if all items in a category are permanently deleted from `wishlist.yaml`, the empty category block must be removed from `wishlist.yaml` as well (enforced by `minItems: 1` in `schemas/wishlist.schema.json`).
 - **Clean URLs**: Strip tracking/referral query parameters (`msclkid`, `gclid`, `fbclid`, `utm_*`, `ref=`, `pd_rd_*`, `pf_rd_*`, `dib=`, `wmlspartner`, `gad_*`) on new or updated URLs while preserving functional variant parameters (`variant=`, `color=`, `childSku=`, `sku=`). Never store HTML-escaped `&amp;` or trailing `srcset` width descriptors (e.g., `%201280w`) in `image.url`.
 - **Mobile-first README display**: `scripts/wishlist.mjs` renders `README.md` for narrow mobile screens using a wrapping category quick-jump bar, bounded `180px` `<img ... width="180" />` thumbnails (permitted by `MD033` allowlist in `.markdownlint-cli2.jsonc`), compact single-line price/buy/checked summaries, no wide tables, and back-to-top links. Prefer lightweight mobile-sized CDN image URLs (around 300–600px wide when available) and concise titles/notes.
-- **Live images**: Use `npm run check:images` (optionally scoped with `-- --id=<id>` or `-- --category=<cat>`) when adding items or refreshing prices to detect dead images (non-2xx status, network errors, or soft-404 `text/html` responses). If an image is dead, look on the manufacturer's product page (`item.url`) first for a working replacement image before falling back to a retailer image.
+- **Live images (direct + GitHub Camo)**: Use `npm run check:images` (optionally scoped with `-- --id=<id>` or `-- --category=<cat>`) when adding items or refreshing prices to detect dead images both directly and through GitHub's `camo.githubusercontent.com` proxy (catching non-2xx status, network errors, soft-404 `text/html` responses, MIME/magic-byte mismatches, and GitHub Camo `HTTP 502` errors caused by upstream CDN `429` rate-limiting such as Shopify CDN). If an image fails directly or via GitHub Camo:
+  1. Look on the manufacturer's product page (`item.url`) first for a working replacement image (avoiding CDNs that rate-limit Camo).
+  2. Fall back to a working non-rate-limited retailer image (e.g., BigCommerce/Amazon CDN).
+  3. If the product is only hosted on a Camo-rate-limited CDN (such as a Shopify-only store), save a lightweight mobile thumbnail (~300–600px wide) under `images/<item-id>.jpg` and reference `images/<item-id>.jpg` in `image.url` (served directly by GitHub without Camo).
 
 ## Commands
 
@@ -30,7 +33,8 @@ npm run render                             # Regenerate README.md from wishlist.
 npm run validate                           # Validate wishlist.yaml (schema + semantic rules)
 npm run lint:md                            # Lint all Markdown files with markdownlint-cli2
 npm run check                              # validate + render --check + lint:md
-npm run check:images                       # Test active image URLs for dead links
+npm run check:images                       # Test active images directly + via GitHub Camo
+npm run check:images -- --no-camo          # Direct-only image check (skip GitHub Camo)
 npm run check:images -- --category=kayak   # Test images in a single category
 npm run check:images -- --id=<item-id>     # Test a single item's image URL
 npm run stats                              # Summary totals and stale price report (>90d)

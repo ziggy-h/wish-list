@@ -478,7 +478,7 @@ categories:
         url: https://hawkenfishing.com/products/copy-of-aero-float-af-1-series
         image:
           alt: Hawken Float
-          url: https://hawkenfishing.com/cdn/shop/products/AF8.jpg?v=1593468707&width=900
+          url: https://cdn11.bigcommerce.com/s-s2ydjd5yv9/images/stencil/500w/products/14981/46439/Aero-Float2__07520.1703165574.jpg?compression=lossy
         price: 4.99
         retrieved: 2026-11-27
         retailer:
@@ -551,7 +551,7 @@ categories:
         url: https://www.mulefishing.com/collections/mule-fishing/products/mule-jig-1-80oz
         image:
           alt: Mule Jig
-          url: https://www.mulefishing.com/cdn/shop/products/180group_1024x1024@2x.png?v=1636452662
+          url: images/mule-jig-1-80oz.jpg
         price: 4.49
         retrieved: 2026-11-27
         retailer:
@@ -599,7 +599,7 @@ categories:
         url: https://zmanfishing.com/products/micro-trd
         image:
           alt: Micro TRD
-          url: https://cdn.shopify.com/s/files/1/0666/9582/3662/products/MTRD-238PK8_540x.jpg?v=1679330319
+          url: https://cdn11.bigcommerce.com/s-s2ydjd5yv9/images/stencil/500w/products/10856/28627/media__91001.1771606567.jpg?compression=lossy
         price: 3.99
         retrieved: 2026-11-27
         retailer:
@@ -720,7 +720,7 @@ categories:
         url: https://rorolure.com/products/roro-swimbait-micro-finesse-1-6
         image:
           alt: Swimbait
-          url: https://rorolure.com/cdn/shop/products/softBait05_590x.png?v=1642036746
+          url: images/roro-swimbait-micro-finesse-1-6.jpg
         price: 2.99
         retrieved: 2026-11-27
         retailer:
@@ -756,7 +756,7 @@ categories:
         url: https://ifishtackle.com/products/dangly-tail?variant=45186402615478
         image:
           alt: Dangly Tail White Pearl
-          url: https://cdn.shopify.com/s/files/1/0524/0363/4358/files/dangly_tail_white_pearl_5.png?v=1781455019&width=500
+          url: images/ifish-dangly-tail.jpg
         price: 3.5
         retrieved: 2026-11-30
         retailer:
@@ -945,6 +945,8 @@ categories:
           name: OMA Store
           url: https://www.originalmagicart.store/products/ancient-carp-print?variant=28036597678167
         size: Premium 18 inches by 24 inches
+        purchased: true
+        purchased_date: "2026-12-25"
       - id: badfish-poster
         name: Badfish Poster
         url: https://www.originalmagicart.store/products/ancient-carp-print?variant=28036597678167
@@ -957,6 +959,8 @@ categories:
           name: Walmart.com
           url: https://www.walmart.com/ip/Sublime-Music-Poster-Everything-Under-The-Sun-Album-Cover-Sun-Fish-Size-24-x-36/16664905999?wmlspartner=wlpa&selectedSellerId=7804&wmlspartner=wlpa&cn=FY25-ENTP-PMAX_cnv_dps_dsn_dis_ad_entp_e_n&gclsrc=aw.ds&adid=2222222229716664905999_7804_6736816237_21407473164&wl0=&wl1=g&wl2=c&wl3=&wl4=&wl5=9019031&wl6=&wl7=&wl8=&wl9=pla&wl10=115068638&wl11=online&wl12=16664905999_7804&veh=sem&gad_source=1&gad_campaignid=21690411341&gbraid=0AAAAADmfBIq2WWpyBBdtAp3mnaTtI987w&gclid=EAIaIQobChMI_IPHzrSfmAMV1jhECB3hHjQxEAQYAyABEgJUo_D_BwE
         size: Premium 24 inches by 36 inches
+        purchased: true
+        purchased_date: "2026-12-25"
   - id: electronics
     name: Electronics
     items:
@@ -972,3 +976,5 @@ categories:
           name: Amazon.com
           url: https://www.amazon.com/dp/B0DDL8WGH5
         option: 2 TX + 1 RX + Charging Case
+        purchased: true
+        purchased_date: "2026-12-25"
