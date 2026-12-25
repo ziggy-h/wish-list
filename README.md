@@ -2,7 +2,7 @@
 
 <!-- Generated from wishlist.yaml via "npm run render". Do not edit manually. -->
 
-**Jump to:** [Kayak (15)](#kayak) · [Fishing tackle (38)](#fishing-tackle) · [Grilling (3)](#grilling) · [Guitar (5)](#guitar) · [Decorations (2)](#decorations) · [Electronics (1)](#electronics)
+**Jump to:** [Kayak (15)](#kayak) · [Fishing tackle (35)](#fishing-tackle) · [Grilling (3)](#grilling) · [Guitar (5)](#guitar) · [Decorations (2)](#decorations) · [Electronics (1)](#electronics)
 
 ---
 
@@ -162,15 +162,7 @@
 
 ### $10+
 
-#### 1. [Mukai B-Chatter Fluorescent Orange](https://www.amazon.com/dp/B09BWT5HW1)
-
-<img src="https://m.media-amazon.com/images/I/21VUdkSLiiL._AC_.jpg" alt="Mukai Chatter Bait Fluorescent Orange" width="180" />
-
-**$17.50** · [Buy at Amazon.com](https://www.amazon.com/dp/B09BWT5HW1) · _Checked 2026-11-28_
-
-- **Color:** Fluorescent Orange
-
-#### 2. [Mukai B-Chatter Pink](https://www.amazon.com/dp/B093DXJDY2)
+#### 1. [Mukai B-Chatter Pink](https://www.amazon.com/dp/B093DXJDY2)
 
 <img src="https://m.media-amazon.com/images/I/211m85ieOwS._AC_.jpg" alt="Mukai Chatter Bait Pink" width="180" />
 
@@ -178,7 +170,7 @@
 
 - **Color:** Pink
 
-#### 3. [Bottom Magic](https://jackson-quon.com/product/2083/)
+#### 2. [Bottom Magic](https://jackson-quon.com/product/2083/)
 
 <img src="https://s3.ap-northeast-1.amazonaws.com/cdn.jackson-quon.com/wordpress/wp-content/uploads/2019/03/24123039/gal.jpg" alt="Plug" width="180" />
 
@@ -187,13 +179,13 @@
 - **Colors:** Red glow chart pink and about shad iii
 - **Model:** Light tune
 
-#### 4. [Terminal Slim Waterproof Ultimate Tuff Tainer](https://www.flambeauoutdoors.com/terminal-slim-waterproof-ultimate-tuff-tainer)
+#### 3. [Terminal Slim Waterproof Ultimate Tuff Tainer](https://www.flambeauoutdoors.com/terminal-slim-waterproof-ultimate-tuff-tainer)
 
 <img src="https://www.flambeauoutdoors.com/resize/shared/images/product/Screenshot-2023-06-15-at-4.27.07-PM.png?bh=250" alt="Terminal Slim Waterproof Ultimate Tuff Tainer" width="180" />
 
 **$15.27** · [Buy at DicksSportingGoods.com](https://www.dickssportinggoods.com/p/flambeau-terminal-ultimate-slim-waterproof-tuff-tainer-22fmbutrmnlltmttftbx/22fmbutrmnlltmttftbx?sku=24229557&camp=CSE:DSG_2301622352571_PLA_pla-4583383006479164&gclid=6a750d5125ad173be72664643dac8da9&gclsrc=3p.ds&msclkid=6a750d5125ad173be72664643dac8da9) · _Checked 2025-12-07_
 
-#### 5. [X-Rap XR04](https://www.rapala.com/us_en/x-rap?childSku=us-XR04YP)
+#### 4. [X-Rap XR04](https://www.rapala.com/us_en/x-rap?childSku=us-XR04YP)
 
 <img src="https://cdn11.bigcommerce.com/s-s2ydjd5yv9/images/stencil/500x500/products/1436/49110/Perch__80496.1781111192.jpg?compression=lossy" alt="X-Rap XR04 Yellow Perch" width="180" />
 
@@ -201,14 +193,6 @@
 
 - **Colors:** Yellow perch, glass ghost, brown trout, and brook trout
 - **Size:** 1-1/2''
-
-#### 6. [Mukai B-Chatter Chartreuse](https://www.amazon.com/dp/B096QZTNVC)
-
-<img src="https://m.media-amazon.com/images/I/21tAzNNPqTS._AC_.jpg" alt="Mukai Chatter Bait Chartreuse" width="180" />
-
-**$12.39** · [Buy at Amazon.com](https://www.amazon.com/dp/B096QZTNVC) · _Checked 2026-11-27_
-
-- **Color:** Chartreuse
 
 ---
 
@@ -238,7 +222,7 @@
 
 **$7.99** · [Buy at FishUSA.com](https://www.fishusa.com/Northland-Rigged-Tungsten-Pin-Fry/) · _Checked 2026-11-27_
 
-- **Colors:** Fruit fly, glo white, gold, and woodtick
+- **Colors:** Fruit fly, ~~glo white~~, gold, and woodtick
 - **Weight:** 1/28 oz.
 
 #### 4. [Tru-Turn Gold Aberdeen Hooks](https://www.basspro.com/p/tru-turn-gold-aberdeen-hooks-model-888bl)
@@ -378,24 +362,16 @@
 
 - **Colors:** Black magic and white no. 1
 
-#### 12. [Coconut Crab](https://www.rapala.com/us_en/coconut-crab)
-
-<img src="https://www.rapala.eu/img/940/940/resize/catalog/product/b/7/b756ec5e43a697_f4jf2po04p6ot7jvf9hj157h0b_55a78ba6.png" alt="Coconut Crab" width="180" />
-
-**$3.99** · [Buy at FishUSA.com](https://www.fishusa.com/13-Fishing-Coconut-Crab-Superior-Soft-Plastics/) · _Checked 2026-11-27_
-
-- **Colors:** Panfish whiskey sour and radioactive pickle
-
-#### 13. [Trout Runner Road Runner](https://ttiblakemore.com/product/road-runner/road-runner-lures-rigged/trout-runner-road-runner/)
+#### 12. [Trout Runner Road Runner](https://ttiblakemore.com/product/road-runner/road-runner-lures-rigged/trout-runner-road-runner/)
 
 <img src="https://ttiblakemore.com/wp-content/uploads/2020/09/Trout-Runner-195-Cajun-Cricket-WEB-SCALED.png" alt="Road runner" width="180" />
 
 **$3.79** · [Buy at FishUSA.com](https://www.fishusa.com/Road-Runner-Trout-Runner-w-Itty-Bit-SwimR/) · _Checked 2026-11-29_
 
-- **Colors:** Glacier, ice out, pink/white, and white
+- **Colors:** ~~Glacier~~, ice out, pink/white, and white
 - **Size:** 1/32 oz.
 
-#### 14. [Dangly Tail](https://ifishtackle.com/products/dangly-tail?variant=45186402615478)
+#### 13. [Dangly Tail](https://ifishtackle.com/products/dangly-tail?variant=45186402615478)
 
 <img src="https://cdn.shopify.com/s/files/1/0524/0363/4358/files/dangly_tail_white_pearl_5.png?v=1781455019&amp;width=500" alt="Dangly Tail White Pearl" width="180" />
 
@@ -403,7 +379,7 @@
 
 - **Colors:** White Pearl, Salty Minnow, and Alabama Gold
 
-#### 15. [Tungsten Bugger 2-Pack](https://widowmakerlures.com/products/tungsten-bugger-2-pack.html)
+#### 14. [Tungsten Bugger 2-Pack](https://widowmakerlures.com/products/tungsten-bugger-2-pack.html)
 
 <img src="https://cdn11.bigcommerce.com/s-pcnmu107/images/stencil/500x500/products/216/1290/All_12__44001.1774459147.jpg?c=2" alt="Tungsten Bugger 12 Colors" width="180" />
 
@@ -413,15 +389,15 @@
 - **Size:** 1/32 oz.
 - **Notes:** Also available as the "Bugger Bundle" (2-pack of all 12 colors, $37.99 for 1/32 oz.).
 
-#### 16. [BrushPile Jigs Brush Bandit](https://www.brushpilejig.com/brush-bandit)
+#### 15. [BrushPile Jigs Brush Bandit](https://www.brushpilejig.com/brush-bandit)
 
 <img src="https://static.wixstatic.com/media/8d3322_6a5bd962e5a147a482783949940951cc~mv2.jpg/v1/fill/w_296,h_222,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/8d3322_6a5bd962e5a147a482783949940951cc~mv2.jpg" alt="Brush Bandit" width="180" />
 
 **$3.29** · [Buy at FishUSA.com](https://www.fishusa.com/BrushPile-Jigs-Bandit-Soft-Bait/) · _Checked 2026-11-27_
 
-- **Colors:** Glow blue, glow chartreuse, glow pink, and orange sunrise
+- **Colors:** ~~Glow blue~~, ~~glow chartreuse~~, ~~glow pink~~, and orange sunrise
 
-#### 17. [Crawdad Orange Tungsten Pine Squirrel Leech Jig](https://www.etsy.com/listing/1853512855/pine-squirrel-leech-size-10-crawdad)
+#### 16. [Crawdad Orange Tungsten Pine Squirrel Leech Jig](https://www.etsy.com/listing/1853512855/pine-squirrel-leech-size-10-crawdad)
 
 <img src="https://i.etsystatic.com/49399853/r/il/ac00ba/6543450288/il_1588xN.6543450288_8h2f.jpg" alt="Crawdad Leech Jig" width="180" />
 
@@ -430,7 +406,7 @@
 - **Size:** 10
 - **Quantity:** 3
 
-#### 18. [Olive Tungsten Pine Squirrel Leech Jig](https://www.etsy.com/listing/1839322144/pine-squirrel-leech-size-10-olive)
+#### 17. [Olive Tungsten Pine Squirrel Leech Jig](https://www.etsy.com/listing/1839322144/pine-squirrel-leech-size-10-olive)
 
 <img src="https://i.etsystatic.com/49399853/r/il/60f878/6543487454/il_1588xN.6543487454_ksb6.jpg" alt="Olive Leech Jig" width="180" />
 
@@ -439,7 +415,7 @@
 - **Size:** 10
 - **Quantity:** 3
 
-#### 19. [Olive Tungsten Pine Squirrel Rubber Leg Leech](https://www.etsy.com/listing/1839932946/pine-squirrel-rubber-leg-leech-size-10)
+#### 18. [Olive Tungsten Pine Squirrel Rubber Leg Leech](https://www.etsy.com/listing/1839932946/pine-squirrel-rubber-leg-leech-size-10)
 
 <img src="https://i.etsystatic.com/49399853/r/il/a8d5e7/6594353529/il_1588xN.6594353529_4ueg.jpg" alt="Olive Pine Squirrel Rubber Leg Leech" width="180" />
 
@@ -448,7 +424,7 @@
 - **Size:** 10
 - **Quantity:** 3
 
-#### 20. [Roro Swimbait Micro Finesse 1.6″](https://rorolure.com/products/roro-swimbait-micro-finesse-1-6)
+#### 19. [Roro Swimbait Micro Finesse 1.6″](https://rorolure.com/products/roro-swimbait-micro-finesse-1-6)
 
 <img src="https://rorolure.com/cdn/shop/products/softBait05_590x.png?v=1642036746" alt="Swimbait" width="180" />
 
@@ -456,7 +432,7 @@
 
 - **Colors:** A, c, k, g, p, and q
 
-#### 21. [Tungsten Dropper](https://widowmakerlures.com/products/tungsten-dropper.html)
+#### 20. [Tungsten Dropper](https://widowmakerlures.com/products/tungsten-dropper.html)
 
 <img src="https://cdn11.bigcommerce.com/s-pcnmu107/images/stencil/160w/products/97/396/Dropper_Colors__30046.1660651623.jpg?c=2" alt="Dropper" width="180" />
 
